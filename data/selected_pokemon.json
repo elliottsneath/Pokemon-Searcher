@@ -1,839 +1,789 @@
 {
     "selected_pokemon": [
-        "absolmegaz",
-        "darkrai",
-        "chiyu",
-        "baxcaliburmega",
-        "aegislash",
-        "aerodactylmega",
-        "altariamega",
         "blastoisemega",
-        "aggronmega",
-        "amoonguss",
-        "aerodactyl",
-        "araquanid",
-        "arctozolt",
-        "abomasnow",
-        "arboliva",
-        "accelgor",
-        "abomasnowmega",
-        "absol",
-        "abra",
-        "delphoxmega",
-        "dianciemega",
-        "deoxysspeed",
-        "celesteela",
         "alomomola",
-        "annihilape",
+        "aegislash",
         "archaludon",
-        "dracozolt",
-        "alakazam",
-        "arcanine",
-        "breloom",
-        "armarouge",
-        "aromatisse",
-        "absolmega",
-        "articunogalar",
-        "alcremie",
-        "ambipom",
-        "aggron",
-        "aipom",
-        "gallademega",
-        "garchomp",
-        "gholdengo",
-        "cinderace",
-        "baxcalibur",
-        "barbaraclemega",
-        "azumarill",
-        "empoleon",
-        "arcaninehisui",
-        "barraskewda",
-        "bronzong",
-        "chandeluremega",
-        "bisharp",
-        "bellibolt",
-        "bombirdier",
-        "ampharosmega",
-        "appletun",
-        "altaria",
-        "amaura",
-        "greattusk",
-        "garchompmegaz",
-        "gougingfire",
-        "froslassmega",
-        "charizardmegax",
-        "blaziken",
         "blacephalon",
-        "goodrahisui",
-        "azelf",
-        "blastoise",
-        "celebi",
-        "cloyster",
-        "blissey",
-        "bewear",
-        "brambleghast",
-        "audino",
-        "archeops",
-        "ampharos",
-        "anorith",
-        "ironvaliant",
-        "greninjamega",
-        "greninja",
-        "irontreads",
-        "corviknight",
-        "charizardmegay",
-        "dracovish",
-        "hawlucha",
-        "basculegion",
-        "chesnaughtmega",
-        "chandelure",
-        "conkeldurr",
-        "braviaryhisui",
-        "braviary",
-        "cetitan",
-        "audinomega",
-        "arctovish",
-        "arbok",
-        "applin",
-        "meowscarada",
-        "landorustherian",
-        "ironbundle",
-        "latios",
-        "dragalgemega",
-        "clefable",
-        "dragonitemega",
-        "hawluchamega",
-        "beedrillmega",
-        "chimechomega",
-        "cyclizar",
-        "diancie",
-        "cofagrigus",
-        "brutebonnet",
-        "cinccino",
-        "banettemega",
-        "articuno",
-        "ariados",
-        "archen",
-        "tapukoko",
-        "latiosmega",
-        "kyurem",
-        "melmetal",
-        "enamorus",
-        "clefablemega",
-        "infernape",
-        "hoopaunbound",
-        "buzzwole",
-        "clodsire",
-        "darmanitan",
-        "drapion",
-        "comfey",
-        "chansey",
-        "decidueye",
-        "barbaracle",
-        "aurorus",
-        "armaldo",
-        "arctibax",
-        "terapagos",
-        "lopunnymega",
-        "landorus",
-        "roaringmoon",
-        "feraligatrmega",
-        "darmanitangalar",
-        "ironboulder",
-        "ironcrown",
         "ceruledge",
-        "cobalion",
-        "diggersby",
-        "gallade",
-        "crawdaunt",
-        "chesnaught",
-        "dhelmise",
-        "cameruptmega",
-        "bouffalant",
-        "avalugg",
-        "aron",
-        "palafin",
-        "mawilemega",
-        "slowkinggalar",
-        "gliscor",
+        "annihilape",
+        "barraskewda",
+        "azumarill",
+        "alakazam",
+        "armarouge",
+        "amoonguss",
+        "celebi",
+        "arctozolt",
+        "alcremie",
+        "marowakalola",
+        "aerodactyl",
+        "exeggutoralola",
+        "abomasnow",
+        "accelgor",
+        "altaria",
+        "abra",
+        "kangaskhanmega",
+        "baxcalibur",
         "dragonite",
-        "jirachi",
-        "krookodile",
-        "deoxysdefense",
-        "cresselia",
-        "donphan",
-        "garganacl",
-        "dragalge",
-        "crabominablemega",
-        "ditto",
-        "centiskorch",
-        "charizard",
-        "avalugghisui",
-        "arrokuda",
-        "scizormega",
-        "medichammega",
-        "staraptormega",
-        "golisopodmega",
+        "enamorus",
+        "blaziken",
+        "ferrothorn",
+        "empoleon",
+        "basculegion",
+        "clodsire",
+        "mukalola",
+        "cobalion",
+        "arcanine",
+        "cloyster",
+        "bellibolt",
+        "persianalola",
+        "ambipom",
+        "sandslashalola",
+        "bellossom",
+        "aggron",
+        "cramorant",
+        "arbok",
+        "absol",
+        "slowbromega",
+        "samurotthisui",
         "excadrill",
+        "jirachi",
+        "clefable",
+        "glimmora",
+        "hatterene",
+        "zapdosgalar",
+        "donphan",
+        "ninetalesalola",
+        "conkeldurr",
+        "azelf",
+        "cofagrigus",
+        "blissey",
+        "raichualola",
+        "arctovish",
+        "articuno",
+        "braviary",
+        "dugtrioalola",
+        "eiscue",
+        "archeops",
+        "aipom",
+        "zygarde",
+        "kartana",
+        "darmanitangalar",
+        "latias",
+        "corviknight",
+        "hydreigon",
+        "hawlucha",
+        "hoopaunbound",
+        "moltresgalar",
+        "araquanid",
+        "cyclizar",
+        "bronzong",
+        "decidueye",
+        "brambleghast",
+        "arboliva",
+        "bewear",
+        "audino",
+        "coalossal",
+        "golemalola",
+        "flareon",
+        "ariados",
+        "diglettalola",
+        "zygarde10",
+        "garchompmega",
+        "latios",
+        "manaphy",
+        "heatran",
+        "ironboulder",
+        "gyaradosmega",
+        "ironcrown",
+        "haxorus",
+        "blastoise",
+        "darmanitan",
+        "comfey",
+        "delphox",
+        "breloom",
+        "aromatisse",
+        "dachsbun",
+        "bruxish",
+        "crabominable",
+        "appletun",
+        "mrmimegalar",
+        "armaldo",
+        "geodudealola",
+        "barbaraclemega",
+        "staraptormega",
+        "dragonitemega",
+        "charizardmegay",
+        "ironhands",
+        "krookodile",
+        "meganiummega",
         "keldeo",
+        "hippowdon",
+        "buzzwole",
+        "deoxysdefense",
+        "dhelmise",
+        "diancie",
+        "cetitan",
+        "barbaracle",
+        "doublade",
+        "charizard",
+        "cradily",
+        "aurorus",
+        "rapidashgalar",
+        "camerupt",
+        "graveleralola",
+        "mew",
+        "pecharunt",
+        "glimmoramega",
+        "ironmoth",
+        "clefablemega",
+        "tyranitarmega",
+        "kingambit",
+        "goodrahisui",
+        "cresselia",
+        "grimmsnarl",
+        "diggersby",
+        "dragalge",
+        "chandelure",
+        "bisharp",
+        "drampa",
+        "crustle",
+        "ditto",
+        "avalugg",
+        "stunfiskgalar",
+        "carbink",
+        "grimeralola",
+        "walkingwake",
+        "tapufini",
+        "rotomwash",
+        "aerodactylmega",
+        "excadrillmega",
+        "venusaurmega",
+        "kommoo",
+        "infernape",
+        "enamorustherian",
+        "lilliganthisui",
+        "dracozolt",
+        "drapion",
+        "chansey",
+        "brutebonnet",
+        "dugtrio",
+        "dusclops",
+        "electivire",
+        "basculin",
+        "gogoat",
+        "carkol",
+        "meowthalola",
+        "zeraora",
+        "victini",
+        "scizor",
+        "charizardmegax",
+        "gardevoirmega",
+        "metagross",
+        "feraligatrmega",
+        "lokix",
+        "espathra",
+        "qwilfishhisui",
+        "entei",
+        "feraligatr",
+        "claydol",
+        "chesnaught",
+        "durant",
+        "emboar",
+        "falinks",
+        "basculinbluestriped",
+        "golbat",
+        "clefairy",
+        "raticatealola",
+        "weavile",
+        "ursalunabloodmoon",
+        "skarmorymega",
+        "primarina",
+        "moltres",
+        "raichumegax",
+        "lycanrocdusk",
+        "fezandipiti",
+        "zoroarkhisui",
+        "floetteeternal",
+        "floatzel",
+        "dondozo",
+        "cinccino",
+        "flapple",
+        "escavalier",
+        "garbodor",
+        "beartic",
+        "golduck",
+        "crocalor",
+        "rattataalola",
+        "ragingbolt",
+        "rillaboom",
+        "nidoqueen",
+        "mamoswine",
+        "weezinggalar",
+        "hydrapple",
+        "florges",
+        "gallade",
+        "dudunsparce",
+        "copperajah",
+        "gigalith",
+        "exploud",
+        "golurk",
+        "bombirdier",
+        "gorebyss",
+        "dunsparce",
+        "sandshrewalola",
+        "salamence",
+        "skarmory",
+        "ogerponhearthflame",
+        "swampertmega",
         "mandibuzz",
         "gengar",
-        "crobat",
-        "dugtrio",
-        "gastrodon",
-        "drampamega",
-        "delphox",
-        "drampa",
-        "decidueyehisui",
-        "clawitzer",
-        "basculin",
-        "axew",
-        "tornadustherian",
-        "mew",
-        "tapulele",
-        "ironmoth",
-        "excadrillmega",
-        "kingambit",
-        "metagross",
-        "gothitelle",
-        "dondozo",
-        "entei",
-        "gyarados",
-        "dudunsparce",
-        "espeon",
-        "eelektross",
-        "drednaw",
-        "claydol",
-        "beartic",
-        "azurill",
-        "sneasler",
-        "tinglu",
-        "kartana",
-        "ferrothorn",
-        "kommoo",
-        "mienshao",
-        "gyaradosmega",
-        "enamorustherian",
-        "floetteeternal",
-        "haxorus",
-        "eelektrossmega",
-        "flygon",
-        "electrodehisui",
-        "drifblim",
-        "copperajah",
-        "beheeyem",
-        "bagon",
-        "urshifu",
-        "necrozma",
-        "floettemega",
-        "meganiummega",
-        "nidoking",
-        "hatterene",
-        "fezandipiti",
-        "florges",
-        "heracross",
-        "emboarmega",
-        "forretress",
-        "emboar",
-        "druddigon",
-        "cradily",
-        "bellossom",
-        "baltoy",
-        "urshifurapidstrike",
-        "ogerponwellspring",
-        "garchompmega",
-        "pecharunt",
-        "nidoqueen",
-        "heracrossmega",
-        "grimmsnarl",
-        "gardevoir",
-        "jellicent",
-        "escavalier",
-        "froslass",
-        "farigiraf",
-        "duraludon",
-        "crustle",
-        "bibarel",
-        "banette",
-        "zapdos",
-        "quaquaval",
-        "gardevoirmega",
-        "primarina",
-        "nihilego",
-        "klefki",
-        "hippowdon",
-        "hydrapple",
-        "meloetta",
-        "espathra",
-        "galvantula",
-        "flamigo",
-        "electivire",
-        "cryogonal",
-        "boltund",
-        "barboach",
-        "zeraora",
-        "rillaboom",
-        "glimmora",
-        "raichumegax",
-        "raikou",
-        "lilliganthisui",
-        "kangaskhanmega",
-        "incineroar",
-        "mudsdale",
-        "falinksmega",
-        "gligar",
-        "hariyama",
-        "exploud",
-        "doublade",
-        "bruxish",
-        "bastiodon",
-        "slowbro",
-        "glimmoramega",
-        "salamence",
-        "rotomheat",
-        "lycanrocdusk",
-        "kleavor",
         "ironjugulis",
-        "ninetales",
-        "feraligatr",
-        "golurkmega",
-        "hitmonlee",
-        "floatzel",
-        "durant",
-        "calyrex",
-        "bayleef",
-        "tapufini",
-        "heatran",
-        "skarmory",
-        "sylveon",
-        "mamoswine",
-        "milotic",
-        "lokix",
-        "noivern",
-        "gigalith",
-        "houndoommega",
-        "inteleon",
-        "garbodor",
-        "dusknoir",
-        "camerupt",
-        "beautifly",
-        "ursalunabloodmoon",
-        "hydreigon",
-        "slowking",
-        "terrakion",
-        "moltres",
-        "moltresgalar",
-        "magnezone",
-        "okidogi",
-        "goodra",
-        "ironthorns",
-        "lanturn",
-        "glaliemega",
+        "heracross",
+        "gardevoir",
+        "duraludon",
+        "crawdaunt",
+        "golisopod",
+        "corsolagalar",
+        "gothitelle",
+        "bouffalant",
+        "gothorita",
         "eldegoss",
-        "carbink",
-        "beedrill",
-        "victini",
-        "ironhands",
-        "swampertmega",
+        "vulpixalola",
+        "volcarona",
+        "slowbro",
+        "necrozma",
+        "okidogi",
+        "gyarados",
+        "ironleaves",
+        "hitmonlee",
+        "garganacl",
+        "eelektross",
+        "crobat",
+        "electrodehisui",
+        "gourgeist",
+        "gurdurr",
+        "carracosta",
+        "guzzlord",
+        "electrode",
+        "amaura",
+        "slowking",
+        "nidoking",
+        "overqwil",
+        "arcaninehisui",
+        "kleavor",
+        "jellicent",
+        "gastrodon",
+        "espeon",
+        "cryogonal",
+        "typhlosionhisui",
+        "hitmonchan",
+        "sneaselhisui",
+        "centiskorch",
+        "avalugghisui",
+        "exeggutor",
+        "ampharos",
         "thundurustherian",
         "ogerpon",
-        "mukalola",
-        "mesprit",
         "pawmot",
-        "heliolisk",
-        "manectricmega",
-        "lickilicky",
-        "glastrier",
-        "golemalola",
-        "carracosta",
-        "beldum",
-        "weavile",
-        "latias",
-        "thundurus",
-        "togekiss",
-        "pidgeotmega",
-        "ninetalesalola",
-        "munkidori",
-        "pinsirmega",
-        "hitmontop",
-        "mismagius",
-        "machamp",
-        "golurk",
-        "golisopod",
-        "charjabug",
-        "bellsprout",
-        "zygarde",
-        "manaphy",
-        "tyranitar",
-        "torkoal",
-        "pyroarmega",
-        "sableyemega",
-        "overqwil",
-        "porygonz",
         "indeedee",
-        "orthworm",
-        "medicham",
-        "gothorita",
-        "guzzlord",
-        "chimecho",
-        "bergmite",
-        "ogerponcornerstone",
-        "volcarona",
-        "toxapex",
-        "reuniclus",
-        "scolipede",
-        "porygon2",
-        "revavroom",
-        "ironleaves",
-        "palossand",
-        "muk",
-        "gourgeist",
-        "honchkrow",
-        "coalossal",
-        "bidoof",
-        "ogerponhearthflame",
-        "zapdosgalar",
-        "tyranitarmega",
-        "sandyshocks",
-        "serperior",
-        "registeel",
-        "ribombee",
-        "kilowattrel",
-        "pangoro",
-        "passimian",
-        "grafaiai",
-        "houndstone",
-        "corsolagalar",
-        "binacle",
-        "pelipper",
-        "zoroarkhisui",
-        "screamtail",
-        "sharpedomega",
-        "roserade",
-        "salazzle",
+        "aggronmega",
         "kingdra",
-        "persianalola",
-        "piloswine",
-        "granbull",
-        "kangaskhan",
-        "crabominable",
-        "blipbug",
-        "ragingbolt",
-        "skeledirge",
-        "silvally",
-        "rotommow",
-        "seismitoad",
-        "lucario",
-        "polteageist",
-        "quagsire",
-        "hitmonchan",
+        "glastrier",
+        "flamigo",
+        "drednaw",
+        "honchkrow",
         "komala",
-        "cramorant",
-        "blitzle",
-        "rotomwash",
-        "swampert",
-        "slowbromega",
-        "scolipedemega",
-        "shaymin",
-        "maushold",
-        "qwilfish",
-        "rotom",
+        "lapras",
+        "clawitzer",
+        "houndoom",
+        "ferroseed",
+        "anorith",
+        "ursaluna",
+        "ogerponcornerstone",
+        "pelipper",
+        "altariamega",
+        "heracrossmega",
+        "klefki",
+        "braviaryhisui",
+        "flygon",
+        "drifblim",
         "hoopa",
-        "liepard",
-        "crocalor",
-        "boldore",
-        "samurotthisui",
-        "tangrowth",
-        "snorlax",
-        "scraftymega",
-        "staraptor",
-        "meowsticmmega",
-        "qwilfishhisui",
-        "rotomfan",
-        "jolteon",
-        "linoone",
+        "lurantis",
+        "leavanny",
         "cursola",
-        "bonsly",
-        "scizor",
-        "tinkaton",
-        "tapubulu",
-        "sinistcha",
-        "swellow",
-        "miltank",
-        "regidrago",
-        "sableye",
+        "kangaskhan",
+        "glaceon",
+        "applin",
+        "sandyshocks",
+        "porygonz",
+        "meowsticmmega",
+        "beedrillmega",
+        "incineroar",
+        "froslass",
+        "druddigon",
+        "houndstone",
+        "mabosstiff",
         "lilligant",
+        "dipplin",
+        "klawf",
+        "glimmet",
+        "archen",
+        "sylveon",
+        "porygon2",
+        "sceptilemega",
+        "chesnaughtmega",
+        "inteleon",
+        "slowbrogalar",
+        "farigiraf",
+        "kabutops",
+        "machamp",
         "ludicolo",
-        "dachsbun",
-        "bounsweet",
-        "skarmorymega",
+        "dodrio",
+        "klinklang",
+        "greedent",
+        "arctibax",
+        "tangrowth",
+        "screamtail",
+        "chandeluremega",
+        "scolipedemega",
+        "chimechomega",
+        "kilowattrel",
+        "goodra",
+        "forretress",
+        "lanturn",
+        "malamar",
+        "magneton",
+        "dubwool",
+        "liepard",
+        "grotle",
+        "aron",
+        "terrakion",
+        "silvally",
+        "reuniclus",
+        "hawluchamega",
+        "lucario",
+        "decidueyehisui",
+        "articunogalar",
+        "lycanroc",
+        "audinomega",
+        "abomasnowmega",
+        "dusknoir",
+        "lycanrocmidnight",
+        "haunter",
+        "arrokuda",
+        "toxapex",
+        "skeledirge",
+        "pinsirmega",
+        "ribombee",
+        "pidgeotmega",
+        "absolmega",
+        "hitmontop",
+        "galvantula",
+        "magmortar",
+        "drampamega",
+        "cameruptmega",
+        "frosmoth",
+        "minior",
+        "heatmor",
+        "axew",
+        "tyranitar",
+        "thundurus",
+        "mienshao",
+        "sinistcha",
+        "pyroarmega",
+        "banettemega",
+        "maushold",
+        "gligar",
+        "emboarmega",
+        "meowsticf",
+        "orbeetle",
+        "granbull",
+        "morpeko",
+        "sliggoohisui",
+        "azurill",
         "volcanion",
         "uxie",
-        "slitherwing",
-        "taurospaldeaaqua",
-        "mimikyu",
-        "rotomfrost",
-        "sharpedo",
-        "mabosstiff",
-        "lycanroc",
-        "dipplin",
-        "braixen",
-        "ursaluna",
-        "weezinggalar",
-        "starmie",
-        "tornadus",
-        "obstagoon",
-        "sceptilemega",
-        "sigilyph",
-        "magmortar",
-        "malamar",
-        "dodrio",
-        "bramblin",
-        "venusaurmega",
-        "zarude",
-        "suicune",
-        "toxtricity",
-        "politoed",
-        "scrafty",
-        "sirfetchd",
-        "magneton",
-        "malamarmega",
-        "dolliv",
-        "brionne",
-        "walkingwake",
-        "talonflame",
-        "tsareena",
-        "regieleki",
-        "slowbrogalar",
-        "skuntank",
-        "marowakalola",
-        "minior",
-        "dottler",
-        "bronzor",
-        "tentacruel",
-        "vikavolt",
-        "rhyperior",
-        "slurpuff",
-        "tyrantrum",
-        "musharna",
-        "orbeetle",
-        "dubwool",
-        "budew",
-        "umbreon",
+        "milotic",
+        "tapubulu",
+        "sableyemega",
+        "crabominablemega",
         "scovillainmega",
-        "stakataka",
-        "ursaring",
-        "omastar",
-        "perrserker",
-        "dugtrioalola",
-        "buizel",
-        "vaporeon",
-        "steelix",
-        "victreebelmega",
-        "venomoth",
-        "oricorio",
-        "pincurchin",
-        "dunsparce",
-        "bulbasaur",
-        "xurkitree",
-        "steelixmega",
-        "weezing",
-        "vileplume",
-        "primeape",
-        "raichu",
-        "duosion",
-        "buneary",
-        "taurospaldeablaze",
-        "wochien",
-        "virizion",
-        "pyroar",
-        "rapidash",
-        "dusclops",
-        "bunnelby",
-        "torterra",
-        "yanmega",
-        "xatu",
-        "raichualola",
-        "rapidashgalar",
-        "eiscue",
-        "burmy",
-        "vanilluxe",
-        "zygarde10",
-        "sandaconda",
-        "regigigas",
-        "electabuzz",
-        "butterfree",
-        "venusaur",
-        "sawk",
-        "roselia",
-        "electrode",
-        "cacnea",
-        "whimsicott",
-        "stunfisk",
-        "runerigus",
-        "emolga",
-        "cacturne",
-        "zoroark",
-        "tangela",
-        "sceptile",
-        "exeggutor",
-        "capsakid",
-        "toedscruel",
-        "scyther",
-        "exeggutoralola",
-        "carkol",
-        "toxicroak",
-        "smeargle",
-        "falinks",
-        "carnivine",
-        "typhlosionhisui",
-        "sneasel",
-        "flapple",
-        "carvanha",
-        "sneaselhisui",
-        "flareon",
-        "cascoon",
-        "spiritomb",
-        "fraxure",
-        "castform",
-        "stoutland",
-        "frogadier",
-        "caterpie",
-        "stunfiskgalar",
-        "frosmoth",
-        "cetoddle",
-        "tatsugiri",
-        "girafarig",
-        "charcadet",
-        "tauros",
-        "glaceon",
-        "charmander",
-        "taurospaldeacombat",
-        "gogoat",
-        "charmeleon",
-        "turtonator",
-        "golbat",
-        "chatot",
-        "typenull",
-        "golduck",
-        "cherrim",
-        "typhlosion",
-        "golem",
-        "cherubi",
-        "victreebel",
-        "gorebyss",
-        "chespin",
-        "vivillon",
-        "grotle",
-        "chewtle",
-        "zangoose",
-        "gurdurr",
-        "chikorita",
-        "haunter",
-        "chimchar",
-        "houndoom",
-        "chinchou",
-        "huntail",
-        "chingling",
-        "illumise",
-        "clamperl",
-        "jynx",
-        "clauncher",
-        "kabutops",
-        "clefairy",
-        "kadabra",
-        "cleffa",
-        "kecleon",
-        "clobbopus",
-        "kingler",
-        "combee",
-        "klawf",
-        "combusken",
-        "klinklang",
-        "corphish",
-        "lapras",
-        "corsola",
-        "leafeon",
-        "corvisquire",
-        "leavanny",
-        "cosmoem",
-        "lickitung",
-        "cosmog",
-        "lurantis",
-        "cottonee",
-        "luxray",
-        "crabrawler",
-        "lycanrocmidnight",
-        "cranidos",
-        "machoke",
-        "croagunk",
-        "magmar",
-        "croconaw",
-        "manectric",
-        "cubchoo",
-        "mantine",
-        "cubone",
-        "marowak",
-        "cufant",
-        "masquerain",
-        "cutiefly",
-        "mawile",
-        "cyndaquil",
-        "meganium",
-        "dartrix",
-        "meowstic",
-        "darumaka",
-        "misdreavus",
-        "darumakagalar",
-        "monferno",
-        "dedenne",
-        "morpeko",
-        "deerling",
-        "mrmime",
-        "deino",
-        "mrmimegalar",
-        "delcatty",
+        "grafaiai",
+        "golurkmega",
         "mrrime",
-        "delibird",
-        "murkrow",
-        "dewgong",
-        "naclstack",
-        "dewott",
-        "oinkologne",
-        "dewpider",
-        "oranguru",
-        "diglett",
-        "persian",
-        "diglettalola",
-        "pikachu",
-        "doduo",
-        "pinsir",
-        "dragonair",
         "poliwrath",
-        "drakloak",
-        "probopass",
-        "dratini",
-        "purugly",
-        "dreepy",
-        "pyukumuku",
-        "drifloon",
-        "quaxwell",
-        "drilbur",
-        "quilladin",
-        "drizzile",
-        "rabsca",
-        "drowzee",
-        "rampardos",
-        "ducklett",
-        "raticate",
-        "duskull",
-        "raticatealola",
-        "dustox",
+        "lickilicky",
+        "mrmime",
+        "huntail",
+        "bagon",
+        "nihilego",
+        "togekiss",
+        "ninetales",
+        "eelektrossmega",
+        "mismagius",
+        "hariyama",
+        "houndoommega",
+        "palossand",
+        "primeape",
+        "masquerain",
+        "naclstack",
+        "illumise",
+        "baltoy",
+        "regieleki",
+        "umbreon",
+        "raikou",
+        "sharpedomega",
+        "mudsdale",
+        "heliolisk",
+        "manectricmega",
+        "rotom",
+        "raichu",
+        "meganium",
+        "ninjask",
+        "jumpluff",
+        "banette",
+        "rotomheat",
+        "regidrago",
+        "steelixmega",
+        "noivern",
+        "ironthorns",
+        "miltank",
+        "sirfetchd",
         "regice",
-        "dwebble",
-        "regirock",
-        "eelektrik",
+        "musharna",
+        "perrserker",
+        "jynx",
+        "barboach",
+        "serperior",
+        "salazzle",
+        "meloetta",
+        "taurospaldeacombat",
+        "jolteon",
+        "omastar",
+        "tangela",
         "rhydon",
-        "eevee",
-        "samurott",
-        "ekans",
         "sandslash",
-        "electrike",
-        "sandslashalola",
-        "elekid",
+        "probopass",
+        "kingler",
+        "bastiodon",
+        "slitherwing",
+        "scolipede",
+        "mesprit",
+        "taurospaldeablaze",
+        "magnezone",
+        "oricorio",
+        "tauros",
+        "rotomfan",
         "sawsbuck",
-        "elgyem",
+        "pyroar",
+        "leafeon",
+        "bayleef",
+        "starmie",
+        "shaymin",
+        "mimikyu",
+        "piloswine",
+        "mantine",
+        "pangoro",
+        "ursaring",
+        "sawk",
         "scovillain",
-        "espurr",
-        "shedinja",
-        "exeggcute",
-        "shelgon",
-        "farfetchd",
-        "shiftry",
-        "farfetchdgalar",
-        "shiinotic",
-        "fearow",
-        "shuckle",
-        "feebas",
-        "simipour",
-        "fennekin",
-        "simisage",
-        "ferroseed",
-        "simisear",
-        "fidough",
-        "slaking",
-        "finizen",
-        "sliggoohisui",
-        "finneon",
-        "spidops",
-        "flaaffy",
-        "squawkabilly",
-        "flabebe",
-        "stantler",
-        "fletchinder",
-        "stonjourner",
-        "fletchling",
-        "sudowoodo",
-        "flittle",
-        "swoobat",
-        "floette",
-        "thievul",
-        "floragato",
-        "throh",
-        "fomantis",
-        "thwackey",
-        "foongus",
-        "togedemaru",
-        "frigibax",
-        "toucannon",
-        "frillish",
-        "trapinch",
-        "froakie",
-        "trevenant",
-        "fuecoco",
+        "pyukumuku",
+        "linoone",
+        "beautifly",
+        "swampert",
+        "suicune",
+        "munkidori",
+        "polteageist",
+        "medicham",
+        "passimian",
         "veluza",
-        "furfrou",
-        "vespiquen",
-        "furret",
-        "vigoroth",
-        "gabite",
-        "volbeat",
-        "gastly",
-        "vullaby",
-        "geodude",
-        "walrein",
-        "geodudealola",
-        "wartortle",
-        "gible",
-        "whiscash",
-        "gimmighoul",
-        "wigglytuff",
-        "glalie",
+        "sneasel",
+        "typenull",
+        "rampardos",
+        "luxray",
+        "beedrill",
+        "tinkaton",
+        "talonflame",
+        "obstagoon",
+        "qwilfish",
+        "falinksmega",
+        "regirock",
+        "victreebel",
+        "steelix",
+        "vivillon",
+        "rapidash",
+        "manectric",
+        "beheeyem",
+        "torkoal",
+        "tentacruel",
+        "taurospaldeaaqua",
+        "registeel",
+        "glaliemega",
+        "rotomfrost",
+        "xatu",
+        "togedemaru",
         "wishiwashi",
-        "glameow",
-        "wobbuffet",
-        "glimmet",
-        "wormadam",
-        "gloom",
-        "wugtrio",
-        "goldeen",
+        "roselia",
+        "marowak",
+        "beldum",
+        "zarude",
+        "tsareena",
+        "politoed",
+        "rhyperior",
+        "scraftymega",
+        "sableye",
+        "typhlosion",
         "wyrdeer",
-        "golett",
+        "scyther",
+        "mawile",
+        "bellsprout",
+        "vaporeon",
+        "revavroom",
+        "staraptor",
+        "victreebelmega",
+        "sceptile",
+        "vanilluxe",
+        "shedinja",
+        "misdreavus",
+        "bergmite",
+        "venusaur",
+        "rotommow",
+        "toxicroak",
+        "muk",
+        "scrafty",
+        "shiinotic",
+        "morgrem",
+        "bibarel",
+        "xurkitree",
+        "seismitoad",
+        "toxtricity",
+        "orthworm",
+        "sharpedo",
+        "stunfisk",
+        "munchlax",
+        "bidoof",
+        "zangoose",
+        "snorlax",
+        "vikavolt",
+        "pincurchin",
+        "sigilyph",
+        "throh",
+        "murkrow",
+        "binacle",
+        "tornadus",
+        "quagsire",
+        "slurpuff",
+        "toucannon",
+        "oinkologne",
+        "blipbug",
+        "roserade",
+        "smeargle",
+        "trevenant",
+        "oranguru",
+        "blitzle",
+        "runerigus",
+        "spiritomb",
+        "turtonator",
+        "phione",
+        "boldore",
+        "sandaconda",
+        "stoutland",
+        "whiscash",
+        "pikachu",
+        "boltund",
+        "skuntank",
+        "swellow",
+        "wobbuffet",
+        "purugly",
+        "bonsly",
+        "stakataka",
+        "swoobat",
+        "quilladin",
+        "bounsweet",
+        "tatsugiri",
+        "thwackey",
+        "rabsca",
+        "braixen",
+        "torterra",
+        "toedscruel",
+        "regigigas",
+        "bramblin",
+        "tyrantrum",
+        "venomoth",
+        "samurott",
+        "brionne",
+        "vileplume",
+        "virizion",
+        "seviper",
+        "bronzor",
+        "weezing",
+        "shiftry",
+        "budew",
+        "whimsicott",
+        "shuckle",
+        "buizel",
+        "wochien",
+        "simipour",
+        "bulbasaur",
+        "yanmega",
+        "simisage",
+        "buneary",
+        "zoroark",
+        "simisear",
+        "bunnelby",
+        "slaking",
+        "burmy",
+        "spidops",
+        "butterfree",
+        "squawkabilly",
+        "cacnea",
+        "stonjourner",
+        "cacturne",
+        "swalot",
+        "calyrex",
+        "thievul",
+        "capsakid",
+        "togetic",
+        "carnivine",
+        "volbeat",
+        "carvanha",
+        "wailord",
+        "cascoon",
+        "walrein",
+        "castform",
+        "wigglytuff",
+        "wugtrio",
         "zebstrika",
+        "caterpie",
+        "cetoddle",
+        "charcadet",
+        "charjabug",
+        "charmander",
+        "charmeleon",
+        "chatot",
+        "cherrim",
+        "cherubi",
+        "chespin",
+        "chewtle",
+        "chikorita",
+        "chimchar",
+        "chimecho",
+        "chinchou",
+        "chingling",
+        "clamperl",
+        "clauncher",
+        "cleffa",
+        "clobbopus",
+        "combee",
+        "combusken",
+        "corphish",
+        "corsola",
+        "corvisquire",
+        "cosmoem",
+        "cosmog",
+        "cottonee",
+        "crabrawler",
+        "cranidos",
+        "croagunk",
+        "croconaw",
+        "cubchoo",
+        "cubone",
+        "cufant",
+        "cutiefly",
+        "cyndaquil",
+        "dartrix",
+        "darumaka",
+        "dedenne",
+        "deerling",
+        "deino",
+        "delcatty",
+        "delibird",
+        "dewgong",
+        "dewott",
+        "dewpider",
+        "diglett",
+        "doduo",
+        "dolliv",
+        "dottler",
+        "dragonair",
+        "drakloak",
+        "dratini",
+        "dreepy",
+        "drifloon",
+        "drilbur",
+        "drizzile",
+        "drowzee",
+        "ducklett",
+        "duosion",
+        "duskull",
+        "dustox",
+        "dwebble",
+        "eelektrik",
+        "eevee",
+        "ekans",
+        "electabuzz",
+        "electrike",
+        "elekid",
+        "elgyem",
+        "emolga",
+        "espurr",
+        "exeggcute",
+        "farfetchd",
+        "fearow",
+        "feebas",
+        "fennekin",
+        "fidough",
+        "finizen",
+        "finneon",
+        "flaaffy",
+        "flabebe",
+        "fletchinder",
+        "fletchling",
+        "flittle",
+        "floette",
+        "floragato",
+        "fomantis",
+        "foongus",
+        "fraxure",
+        "frigibax",
+        "frillish",
+        "froakie",
+        "frogadier",
+        "fuecoco",
+        "furfrou",
+        "furret",
+        "gabite",
+        "darumakagalar",
+        "farfetchdgalar",
+        "linoonegalar",
+        "meowthgalar",
+        "ponytagalar",
+        "slowpokegalar",
+        "yamaskgalar",
+        "zigzagoongalar",
+        "gastly",
+        "geodude",
+        "gible",
+        "gimmighoul",
+        "gimmighoulroaming",
+        "girafarig",
+        "glalie",
+        "glameow",
+        "gloom",
+        "goldeen",
+        "golem",
+        "golett",
         "goomy",
         "gossifleur",
         "gothita",
         "grapploct",
         "graveler",
-        "graveleralola",
         "greavard",
-        "greedent",
         "grimer",
-        "grimeralola",
         "grookey",
         "grovyle",
         "growlithe",
-        "growlithehisui",
         "grubbin",
         "grumpig",
         "gulpin",
@@ -842,10 +792,12 @@
         "happiny",
         "hatenna",
         "hattrem",
-        "heatmor",
         "helioptile",
         "herdier",
         "hippopotas",
+        "growlithehisui",
+        "voltorbhisui",
+        "zoruahisui",
         "honedge",
         "hoothoot",
         "hoppip",
@@ -859,10 +811,11 @@
         "jangmoo",
         "jigglypuff",
         "joltik",
-        "jumpluff",
         "kabuto",
+        "kadabra",
         "kakuna",
         "karrablast",
+        "kecleon",
         "kirlia",
         "klang",
         "klink",
@@ -879,9 +832,9 @@
         "lechonk",
         "ledian",
         "ledyba",
+        "lickitung",
         "lileep",
         "lillipup",
-        "linoonegalar",
         "litleo",
         "litten",
         "litwick",
@@ -893,10 +846,12 @@
         "lunatone",
         "luvdisc",
         "luxio",
+        "machoke",
         "machop",
         "magby",
         "magcargo",
         "magikarp",
+        "magmar",
         "magnemite",
         "makuhita",
         "mankey",
@@ -908,10 +863,9 @@
         "marshtomp",
         "maschiff",
         "meditite",
+        "ampharosmega",
         "meltan",
         "meowth",
-        "meowthalola",
-        "meowthgalar",
         "metang",
         "metapod",
         "mienfoo",
@@ -920,12 +874,11 @@
         "mimejr",
         "minccino",
         "minun",
+        "monferno",
         "morelull",
-        "morgrem",
         "mothim",
         "mudbray",
         "mudkip",
-        "munchlax",
         "munna",
         "nacli",
         "natu",
@@ -935,7 +888,6 @@
         "nidorina",
         "nidorino",
         "nincada",
-        "ninjask",
         "noctowl",
         "noibat",
         "nosepass",
@@ -948,6 +900,7 @@
         "onix",
         "oshawott",
         "pachirisu",
+        "wooperpaldea",
         "palpitoad",
         "pancham",
         "panpour",
@@ -959,10 +912,10 @@
         "pawmi",
         "pawmo",
         "pawniard",
+        "persian",
         "petilil",
         "phanpy",
         "phantump",
-        "phione",
         "pichu",
         "pidgeot",
         "pidgeotto",
@@ -971,6 +924,7 @@
         "pignite",
         "pikipek",
         "pineco",
+        "pinsir",
         "piplup",
         "plusle",
         "poipole",
@@ -978,7 +932,6 @@
         "poliwhirl",
         "poltchageist",
         "ponyta",
-        "ponytagalar",
         "poochyena",
         "popplio",
         "porygon",
@@ -988,11 +941,12 @@
         "pupitar",
         "purrloin",
         "quaxly",
+        "quaxwell",
         "quilava",
         "raboot",
         "ralts",
+        "raticate",
         "rattata",
-        "rattataalola",
         "relicanth",
         "rellor",
         "remoraid",
@@ -1007,7 +961,6 @@
         "salandit",
         "sandile",
         "sandshrew",
-        "sandshrewalola",
         "sandygast",
         "scatterbug",
         "scorbunny",
@@ -1019,8 +972,8 @@
         "seel",
         "sentret",
         "servine",
-        "seviper",
         "sewaddle",
+        "shelgon",
         "shellder",
         "shellos",
         "shelmet",
@@ -1042,7 +995,6 @@
         "slakoth",
         "sliggoo",
         "slowpoke",
-        "slowpokegalar",
         "slugma",
         "smoliv",
         "smoochum",
@@ -1063,18 +1015,19 @@
         "sprigatito",
         "spritzee",
         "squirtle",
+        "stantler",
         "staravia",
         "starly",
         "staryu",
         "steenee",
         "stufful",
         "stunky",
+        "sudowoodo",
         "sunflora",
         "sunkern",
         "surskit",
         "swablu",
         "swadloon",
-        "swalot",
         "swanna",
         "swinub",
         "swirlix",
@@ -1091,12 +1044,12 @@
         "tirtouga",
         "toedscool",
         "togepi",
-        "togetic",
         "torchic",
         "torracat",
         "totodile",
         "toxel",
         "tranquill",
+        "trapinch",
         "treecko",
         "tropius",
         "trubbish",
@@ -1107,18 +1060,20 @@
         "tyrogue",
         "tyrunt",
         "unfezant",
+        "unown",
         "vanillish",
         "vanillite",
         "varoom",
         "venipede",
         "venonat",
+        "vespiquen",
         "vibrava",
+        "vigoroth",
         "voltorb",
-        "voltorbhisui",
+        "vullaby",
         "vulpix",
-        "vulpixalola",
         "wailmer",
-        "wailord",
+        "wartortle",
         "watchog",
         "wattrel",
         "weedle",
@@ -1131,1143 +1086,803 @@
         "woobat",
         "wooloo",
         "wooper",
-        "wooperpaldea",
+        "wormadam",
         "wurmple",
         "wynaut",
         "yamask",
-        "yamaskgalar",
         "yamper",
         "yanma",
         "yungoos",
         "zigzagoon",
-        "zigzagoongalar",
         "zorua",
-        "zoruahisui",
         "zubat",
         "zweilous"
     ],
-    "draft_pools": 5,
+    "draft_pools": 0,
     "draft_board": {
-        "absolmegaz": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                4,
-                5
-            ]
-        },
-        "delphoxmega": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "gallademega": {
-            "cost": 19,
-            "drafted_in": [
-                3,
-                5
-            ]
-        },
-        "greattusk": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "ironvaliant": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "meowscarada": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "tapukoko": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "terapagos": {
-            "cost": 19,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "darkrai": {
-            "cost": 18,
-            "drafted_in": [
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "dianciemega": {
-            "cost": 18,
-            "drafted_in": [
-                3,
-                4
-            ]
-        },
-        "garchomp": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "garchompmegaz": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                2,
-                4,
-                5
-            ]
-        },
-        "greninjamega": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "landorustherian": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                5
-            ]
-        },
-        "latiosmega": {
-            "cost": 18,
-            "drafted_in": [
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "lopunnymega": {
-            "cost": 18,
-            "drafted_in": [
-                3,
-                4,
-                5
-            ]
-        },
-        "palafin": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "scizormega": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "tornadustherian": {
-            "cost": 18,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "chiyu": {
-            "cost": 17,
-            "drafted_in": [
-                1,
-                2,
-                3
-            ]
-        },
-        "deoxysspeed": {
-            "cost": 17,
-            "drafted_in": [
-                3
-            ]
-        },
-        "gholdengo": {
-            "cost": 17,
-            "drafted_in": [
-                1,
-                2,
-                3
-            ]
-        },
-        "gougingfire": {
-            "cost": 17,
-            "drafted_in": [
-                5
-            ]
-        },
-        "greninja": {
-            "cost": 17,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                5
-            ]
-        },
-        "ironbundle": {
-            "cost": 17,
-            "drafted_in": [
-                1,
-                2,
-                4,
-                5
-            ]
-        },
-        "kyurem": {
-            "cost": 17,
-            "drafted_in": []
-        },
-        "landorus": {
-            "cost": 17,
-            "drafted_in": [
-                1,
-                2,
-                4,
-                5
-            ]
-        },
-        "mawilemega": {
-            "cost": 17,
-            "drafted_in": []
-        },
-        "medichammega": {
-            "cost": 17,
-            "drafted_in": [
-                1
-            ]
-        },
-        "mew": {
-            "cost": 17,
-            "drafted_in": [
-                3,
-                5
-            ]
-        },
-        "sneasler": {
-            "cost": 17,
-            "drafted_in": [
-                2,
-                3,
-                4
-            ]
-        },
-        "baxcaliburmega": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                2,
-                4
-            ]
-        },
-        "celesteela": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                3,
-                5
-            ]
-        },
-        "cinderace": {
-            "cost": 16,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "froslassmega": {
-            "cost": 16,
-            "drafted_in": [
-                1
-            ]
-        },
-        "irontreads": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "latios": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
-        "melmetal": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                4,
-                5
-            ]
-        },
-        "roaringmoon": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4
-            ]
-        },
-        "slowkinggalar": {
-            "cost": 16,
-            "drafted_in": [
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "staraptormega": {
-            "cost": 16,
-            "drafted_in": [
-                3
-            ]
-        },
-        "tapulele": {
-            "cost": 16,
-            "drafted_in": [
-                2
-            ]
-        },
-        "tinglu": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4
-            ]
-        },
-        "urshifu": {
-            "cost": 16,
-            "drafted_in": [
-                3
-            ]
-        },
-        "urshifurapidstrike": {
-            "cost": 16,
-            "drafted_in": [
-                4
-            ]
-        },
-        "zapdos": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "zeraora": {
-            "cost": 16,
-            "drafted_in": [
-                1,
-                2,
-                5
-            ]
-        },
-        "aegislash": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
         "alomomola": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
+            "cost": 21,
+            "drafted_in": []
         },
         "baxcalibur": {
-            "cost": 15,
-            "drafted_in": [
-                2
-            ]
-        },
-        "charizardmegax": {
-            "cost": 15,
+            "cost": 21,
             "drafted_in": []
         },
-        "corviknight": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "dragalgemega": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2
-            ]
-        },
-        "enamorus": {
-            "cost": 15,
-            "drafted_in": [
-                2,
-                4
-            ]
-        },
-        "feraligatrmega": {
-            "cost": 15,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "gliscor": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "golisopodmega": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "ironmoth": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4
-            ]
+        "samurotthisui": {
+            "cost": 21,
+            "drafted_in": []
         },
         "kartana": {
-            "cost": 15,
-            "drafted_in": [
-                4
-            ]
-        },
-        "necrozma": {
-            "cost": 15,
-            "drafted_in": [
-                5
-            ]
-        },
-        "ogerponwellspring": {
-            "cost": 15,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "quaquaval": {
-            "cost": 15,
-            "drafted_in": [
-                3
-            ]
-        },
-        "rillaboom": {
-            "cost": 15,
-            "drafted_in": [
-                2,
-                3
-            ]
-        },
-        "slowbro": {
-            "cost": 15,
-            "drafted_in": [
-                4
-            ]
-        },
-        "tapufini": {
-            "cost": 15,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "ursalunabloodmoon": {
-            "cost": 15,
-            "drafted_in": [
-                4
-            ]
-        },
-        "victini": {
-            "cost": 15,
-            "drafted_in": [
-                5
-            ]
-        },
-        "weavile": {
-            "cost": 15,
-            "drafted_in": [
-                2,
-                4
-            ]
-        },
-        "zygarde": {
-            "cost": 15,
-            "drafted_in": []
-        },
-        "aerodactylmega": {
-            "cost": 14,
-            "drafted_in": []
-        },
-        "annihilape": {
-            "cost": 14,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "barbaraclemega": {
-            "cost": 14,
-            "drafted_in": []
-        },
-        "blaziken": {
-            "cost": 14,
-            "drafted_in": []
-        },
-        "charizardmegay": {
-            "cost": 14,
-            "drafted_in": []
-        },
-        "clefable": {
-            "cost": 14,
-            "drafted_in": [
-                4,
-                5
-            ]
-        },
-        "clefablemega": {
-            "cost": 14,
-            "drafted_in": []
-        },
-        "darmanitangalar": {
-            "cost": 14,
-            "drafted_in": [
-                2
-            ]
-        },
-        "dragonite": {
-            "cost": 14,
-            "drafted_in": [
-                1,
-                4,
-                5
-            ]
-        },
-        "excadrill": {
-            "cost": 14,
-            "drafted_in": [
-                4
-            ]
-        },
-        "excadrillmega": {
-            "cost": 14,
-            "drafted_in": []
-        },
-        "ferrothorn": {
-            "cost": 14,
-            "drafted_in": [
-                2,
-                3,
-                5
-            ]
-        },
-        "floettemega": {
-            "cost": 14,
+            "cost": 21,
             "drafted_in": []
         },
         "garchompmega": {
-            "cost": 14,
+            "cost": 21,
+            "drafted_in": []
+        },
+        "staraptormega": {
+            "cost": 21,
+            "drafted_in": []
+        },
+        "mew": {
+            "cost": 21,
+            "drafted_in": []
+        },
+        "walkingwake": {
+            "cost": 21,
+            "drafted_in": []
+        },
+        "zeraora": {
+            "cost": 21,
+            "drafted_in": []
+        },
+        "aegislash": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "dragonite": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "excadrill": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "darmanitangalar": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "latios": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "dragonitemega": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "pecharunt": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "tapufini": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "victini": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "weavile": {
+            "cost": 20,
+            "drafted_in": []
+        },
+        "archaludon": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "enamorus": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "jirachi": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "latias": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "manaphy": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "charizardmegay": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "glimmoramega": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "rotomwash": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "scizor": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "ursalunabloodmoon": {
+            "cost": 19,
+            "drafted_in": []
+        },
+        "blacephalon": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "blaziken": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "clefable": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "corviknight": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "heatran": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "ironhands": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "ironmoth": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "aerodactylmega": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "charizardmegax": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "skarmorymega": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "ragingbolt": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "salamence": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "zygarde": {
+            "cost": 18,
+            "drafted_in": []
+        },
+        "ceruledge": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "ferrothorn": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "glimmora": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "hydreigon": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "ironboulder": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "krookodile": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "clefablemega": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "excadrillmega": {
+            "cost": 17,
             "drafted_in": []
         },
         "gardevoirmega": {
-            "cost": 14,
-            "drafted_in": [
-                1
-            ]
-        },
-        "glimmora": {
-            "cost": 14,
-            "drafted_in": [
-                4
-            ]
-        },
-        "glimmoramega": {
-            "cost": 14,
-            "drafted_in": [
-                5
-            ]
-        },
-        "heatran": {
-            "cost": 14,
-            "drafted_in": [
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "hydreigon": {
-            "cost": 14,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
-        "ironhands": {
-            "cost": 14,
-            "drafted_in": [
-                2
-            ]
-        },
-        "latias": {
-            "cost": 14,
-            "drafted_in": [
-                2
-            ]
-        },
-        "manaphy": {
-            "cost": 14,
+            "cost": 17,
             "drafted_in": []
         },
-        "ogerponcornerstone": {
-            "cost": 14,
+        "primarina": {
+            "cost": 17,
             "drafted_in": []
         },
-        "ogerponhearthflame": {
-            "cost": 14,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "pelipper": {
-            "cost": 14,
-            "drafted_in": [
-                4
-            ]
-        },
-        "ragingbolt": {
-            "cost": 14,
-            "drafted_in": [
-                1,
-                4
-            ]
-        },
-        "rotomwash": {
-            "cost": 14,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "samurotthisui": {
-            "cost": 14,
-            "drafted_in": [
-                1,
-                3,
-                4,
-                5
-            ]
-        },
-        "scizor": {
-            "cost": 14,
-            "drafted_in": [
-                2,
-                3,
-                5
-            ]
-        },
-        "skarmorymega": {
-            "cost": 14,
+        "rillaboom": {
+            "cost": 17,
             "drafted_in": []
         },
-        "ursaluna": {
-            "cost": 14,
+        "skarmory": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "volcarona": {
+            "cost": 17,
+            "drafted_in": []
+        },
+        "annihilape": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "empoleon": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "hatterene": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "hawlucha": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "gyaradosmega": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "meganiummega": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "tyranitarmega": {
+            "cost": 16,
             "drafted_in": []
         },
         "venusaurmega": {
-            "cost": 14,
-            "drafted_in": [
-                3
-            ]
+            "cost": 16,
+            "drafted_in": []
         },
-        "walkingwake": {
+        "metagross": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "moltres": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "nidoqueen": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "ogerponhearthflame": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "slowbro": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "slowking": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "thundurustherian": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "ursaluna": {
+            "cost": 16,
+            "drafted_in": []
+        },
+        "barraskewda": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "basculegion": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "zapdosgalar": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "hoopaunbound": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "ironcrown": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "keldeo": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "kingambit": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "kommoo": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "feraligatrmega": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "raichumegax": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "slowbromega": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "swampertmega": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "necrozma": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "nidoking": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "ogerpon": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "ogerponcornerstone": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "sandyshocks": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "sylveon": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "tangrowth": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "terrakion": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "toxapex": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "tyranitar": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "volcanion": {
+            "cost": 15,
+            "drafted_in": []
+        },
+        "azumarill": {
             "cost": 14,
+            "drafted_in": []
+        },
+        "clodsire": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "donphan": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "moltresgalar": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "haxorus": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "hippowdon": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "goodrahisui": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "infernape": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "lokix": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "lycanrocdusk": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "mamoswine": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "mandibuzz": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "okidogi": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "overqwil": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "pawmot": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "pelipper": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "porygonz": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "porygon2": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "screamtail": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "silvally": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "skeledirge": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "thundurus": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "uxie": {
+            "cost": 14,
+            "drafted_in": []
+        },
+        "alakazam": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "mukalola": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "ninetalesalola": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "araquanid": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "blastoise": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "buzzwole": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "cresselia": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "enamorustherian": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "espathra": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "fezandipiti": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "weezinggalar": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "gengar": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "gyarados": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "arcaninehisui": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "indeedee": {
+            "cost": 13,
             "drafted_in": []
         },
         "altariamega": {
             "cost": 13,
             "drafted_in": []
         },
-        "archaludon": {
-            "cost": 13,
-            "drafted_in": [
-                3,
-                4
-            ]
-        },
-        "azumarill": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "blacephalon": {
-            "cost": 13,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
-        "dracovish": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "dragonitemega": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "infernape": {
-            "cost": 13,
-            "drafted_in": [
-                3,
-                5
-            ]
-        },
-        "ironboulder": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "jirachi": {
-            "cost": 13,
-            "drafted_in": [
-                1,
-                2,
-                5
-            ]
-        },
-        "keldeo": {
-            "cost": 13,
-            "drafted_in": [
-                1,
-                2,
-                5
-            ]
-        },
-        "kingambit": {
-            "cost": 13,
-            "drafted_in": [
-                1
-            ]
-        },
-        "kommoo": {
-            "cost": 13,
-            "drafted_in": [
-                1,
-                4
-            ]
-        },
-        "meganiummega": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "pecharunt": {
-            "cost": 13,
-            "drafted_in": [
-                1,
-                2,
-                4,
-                5
-            ]
-        },
-        "primarina": {
-            "cost": 13,
-            "drafted_in": [
-                1,
-                2,
-                4,
-                5
-            ]
-        },
-        "raichumegax": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "salamence": {
-            "cost": 13,
-            "drafted_in": [
-                3
-            ]
-        },
-        "skarmory": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "slowking": {
-            "cost": 13,
-            "drafted_in": [
-                2
-            ]
-        },
-        "swampertmega": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "thundurus": {
-            "cost": 13,
-            "drafted_in": [
-                2,
-                3
-            ]
-        },
-        "tyranitar": {
-            "cost": 13,
-            "drafted_in": []
-        },
-        "volcarona": {
-            "cost": 13,
-            "drafted_in": [
-                3
-            ]
-        },
-        "zapdosgalar": {
+        "barbaraclemega": {
             "cost": 13,
             "drafted_in": []
         },
         "blastoisemega": {
-            "cost": 12,
-            "drafted_in": [
-                2
-            ]
-        },
-        "dracozolt": {
-            "cost": 12,
+            "cost": 13,
             "drafted_in": []
         },
-        "empoleon": {
-            "cost": 12,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "goodrahisui": {
-            "cost": 12,
+        "chandeluremega": {
+            "cost": 13,
             "drafted_in": []
         },
-        "hawlucha": {
-            "cost": 12,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "hawluchamega": {
-            "cost": 12,
+        "kangaskhanmega": {
+            "cost": 13,
             "drafted_in": []
         },
-        "hoopaunbound": {
-            "cost": 12,
-            "drafted_in": [
-                5
-            ]
-        },
-        "ironcrown": {
-            "cost": 12,
-            "drafted_in": [
-                1
-            ]
-        },
-        "krookodile": {
-            "cost": 12,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "mandibuzz": {
-            "cost": 12,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "metagross": {
-            "cost": 12,
-            "drafted_in": [
-                1,
-                3
-            ]
+        "pinsirmega": {
+            "cost": 13,
+            "drafted_in": []
         },
         "mienshao": {
-            "cost": 12,
-            "drafted_in": [
-                4
-            ]
-        },
-        "nidoking": {
-            "cost": 12,
+            "cost": 13,
             "drafted_in": []
         },
-        "nidoqueen": {
-            "cost": 12,
+        "milotic": {
+            "cost": 13,
             "drafted_in": []
         },
         "nihilego": {
-            "cost": 12,
-            "drafted_in": [
-                1,
-                3,
-                5
-            ]
-        },
-        "raikou": {
-            "cost": 12,
-            "drafted_in": [
-                3,
-                4
-            ]
-        },
-        "rotomheat": {
-            "cost": 12,
-            "drafted_in": [
-                1,
-                3,
-                5
-            ]
-        },
-        "sylveon": {
-            "cost": 12,
-            "drafted_in": [
-                4
-            ]
-        },
-        "terrakion": {
-            "cost": 12,
+            "cost": 13,
             "drafted_in": []
         },
-        "thundurustherian": {
-            "cost": 12,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
+        "regieleki": {
+            "cost": 13,
+            "drafted_in": []
         },
-        "togekiss": {
-            "cost": 12,
+        "rotomheat": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "serperior": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "slitherwing": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "starmie": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "swampert": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "tinkaton": {
+            "cost": 13,
             "drafted_in": []
         },
         "torkoal": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "zarude": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "zygarde10": {
+            "cost": 13,
+            "drafted_in": []
+        },
+        "armarouge": {
             "cost": 12,
             "drafted_in": []
         },
-        "toxapex": {
+        "cobalion": {
             "cost": 12,
             "drafted_in": []
         },
-        "tyranitarmega": {
+        "conkeldurr": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "cyclizar": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "darmanitan": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "deoxysdefense": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "grimmsnarl": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "lilliganthisui": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "qwilfishhisui": {
             "cost": 12,
             "drafted_in": []
         },
         "zoroarkhisui": {
             "cost": 12,
-            "drafted_in": [
-                1
-            ]
+            "drafted_in": []
+        },
+        "hydrapple": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "ironjugulis": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "ironleaves": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "kleavor": {
+            "cost": 12,
+            "drafted_in": []
         },
         "aggronmega": {
-            "cost": 11,
-            "drafted_in": [
-                2
-            ]
+            "cost": 12,
+            "drafted_in": []
         },
-        "alakazam": {
+        "heracrossmega": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "meowsticmmega": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "sceptilemega": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "scolipedemega": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "reuniclus": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "ribombee": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "sinistcha": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "tapubulu": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "togekiss": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "umbreon": {
+            "cost": 12,
+            "drafted_in": []
+        },
+        "amoonguss": {
             "cost": 11,
             "drafted_in": []
         },
-        "arcaninehisui": {
+        "arcanine": {
             "cost": 11,
-            "drafted_in": [
-                1
-            ]
+            "drafted_in": []
         },
         "azelf": {
             "cost": 11,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
-        "basculegion": {
+        "bronzong": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "comfey": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "dhelmise": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "diggersby": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "dracozolt": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "entei": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "floetteeternal": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "florges": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "heracross": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "hitmonlee": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "jellicent": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "kingdra": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "klefki": {
             "cost": 11,
             "drafted_in": []
         },
         "beedrillmega": {
             "cost": 11,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
-        "buzzwole": {
-            "cost": 11,
-            "drafted_in": [
-                1
-            ]
-        },
-        "ceruledge": {
-            "cost": 11,
-            "drafted_in": [
-                3
-            ]
-        },
-        "deoxysdefense": {
+        "chesnaughtmega": {
             "cost": 11,
             "drafted_in": []
         },
-        "gengar": {
+        "chimechomega": {
             "cost": 11,
             "drafted_in": []
         },
-        "gothitelle": {
+        "hawluchamega": {
             "cost": 11,
             "drafted_in": []
-        },
-        "gyaradosmega": {
-            "cost": 11,
-            "drafted_in": []
-        },
-        "hatterene": {
-            "cost": 11,
-            "drafted_in": []
-        },
-        "heracrossmega": {
-            "cost": 11,
-            "drafted_in": [
-                5
-            ]
-        },
-        "klefki": {
-            "cost": 11,
-            "drafted_in": [
-                2
-            ]
-        },
-        "lilliganthisui": {
-            "cost": 11,
-            "drafted_in": []
-        },
-        "lycanrocdusk": {
-            "cost": 11,
-            "drafted_in": []
-        },
-        "mamoswine": {
-            "cost": 11,
-            "drafted_in": [
-                3
-            ]
-        },
-        "moltres": {
-            "cost": 11,
-            "drafted_in": [
-                3
-            ]
-        },
-        "ogerpon": {
-            "cost": 11,
-            "drafted_in": [
-                1,
-                3,
-                5
-            ]
         },
         "pidgeotmega": {
             "cost": 11,
@@ -2277,246 +1892,239 @@
             "cost": 11,
             "drafted_in": []
         },
-        "reuniclus": {
-            "cost": 11,
-            "drafted_in": []
-        },
-        "sandyshocks": {
-            "cost": 11,
-            "drafted_in": []
-        },
-        "screamtail": {
-            "cost": 11,
-            "drafted_in": [
-                1,
-                2,
-                3
-            ]
-        },
-        "skeledirge": {
-            "cost": 11,
-            "drafted_in": [
-                1
-            ]
-        },
-        "swampert": {
-            "cost": 11,
-            "drafted_in": [
-                5
-            ]
-        },
-        "tangrowth": {
-            "cost": 11,
-            "drafted_in": [
-                5
-            ]
-        },
-        "tinkaton": {
-            "cost": 11,
-            "drafted_in": [
-                1,
-                3,
-                5
-            ]
-        },
-        "volcanion": {
-            "cost": 11,
-            "drafted_in": [
-                2,
-                4
-            ]
-        },
-        "amoonguss": {
-            "cost": 10,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
-        "arcanine": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "barraskewda": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "blastoise": {
-            "cost": 10,
-            "drafted_in": [
-                5
-            ]
-        },
-        "chesnaughtmega": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "chimechomega": {
-            "cost": 10,
-            "drafted_in": [
-                4
-            ]
-        },
-        "clodsire": {
-            "cost": 10,
-            "drafted_in": [
-                4
-            ]
-        },
-        "cobalion": {
-            "cost": 10,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "cresselia": {
-            "cost": 10,
-            "drafted_in": [
-                5
-            ]
-        },
-        "crobat": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "dondozo": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "enamorustherian": {
-            "cost": 10,
-            "drafted_in": [
-                1
-            ]
-        },
-        "fezandipiti": {
-            "cost": 10,
-            "drafted_in": [
-                1,
-                3,
-                4,
-                5
-            ]
-        },
-        "grimmsnarl": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "hippowdon": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "kangaskhanmega": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "kleavor": {
-            "cost": 10,
-            "drafted_in": []
-        },
-        "milotic": {
-            "cost": 10,
-            "drafted_in": [
-                2,
-                3,
-                5
-            ]
-        },
-        "moltresgalar": {
-            "cost": 10,
-            "drafted_in": [
-                4
-            ]
-        },
-        "mukalola": {
-            "cost": 10,
-            "drafted_in": [
-                4
-            ]
-        },
-        "ninetalesalola": {
-            "cost": 10,
-            "drafted_in": [
-                1
-            ]
-        },
         "sableyemega": {
-            "cost": 10,
+            "cost": 11,
+            "drafted_in": []
+        },
+        "ninetales": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "raikou": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "regidrago": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "salazzle": {
+            "cost": 11,
             "drafted_in": []
         },
         "scolipede": {
-            "cost": 10,
-            "drafted_in": [
-                2
-            ]
+            "cost": 11,
+            "drafted_in": []
         },
-        "serperior": {
+        "shaymin": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "suicune": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "talonflame": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "tentacruel": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "tsareena": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "vaporeon": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "venusaur": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "xurkitree": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "zangoose": {
+            "cost": 11,
+            "drafted_in": []
+        },
+        "celebi": {
             "cost": 10,
-            "drafted_in": [
-                1,
-                5
-            ]
+            "drafted_in": []
+        },
+        "cloyster": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "cofagrigus": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "decidueye": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "delphox": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "diancie": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "dragalge": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "drapion": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "feraligatr": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "floatzel": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "gallade": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "gardevoir": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "garganacl": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "gastrodon": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "glastrier": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "braviaryhisui": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "incineroar": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "inteleon": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "kilowattrel": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "lucario": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "absolmega": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "banettemega": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "crabominablemega": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "eelektrossmega": {
+            "cost": 10,
+            "drafted_in": []
         },
         "sharpedomega": {
             "cost": 10,
             "drafted_in": []
         },
-        "silvally": {
+        "steelixmega": {
             "cost": 10,
             "drafted_in": []
         },
-        "slowbromega": {
+        "meloetta": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "mesprit": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "mimikyu": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "munkidori": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "obstagoon": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "taurospaldeaaqua": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "politoed": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "revavroom": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "rotommow": {
+            "cost": 10,
+            "drafted_in": []
+        },
+        "seismitoad": {
             "cost": 10,
             "drafted_in": []
         },
         "snorlax": {
             "cost": 10,
-            "drafted_in": [
-                4
-            ]
+            "drafted_in": []
         },
-        "tapubulu": {
+        "tornadus": {
             "cost": 10,
             "drafted_in": []
         },
-        "uxie": {
-            "cost": 10,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "weezinggalar": {
-            "cost": 10,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "zarude": {
-            "cost": 10,
-            "drafted_in": [
-                1,
-                2,
-                4
-            ]
-        },
-        "aerodactyl": {
+        "arctozolt": {
             "cost": 9,
-            "drafted_in": [
-                1
-            ]
+            "drafted_in": []
+        },
+        "bellibolt": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "blissey": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "brambleghast": {
+            "cost": 9,
+            "drafted_in": []
         },
         "breloom": {
             "cost": 9,
             "drafted_in": []
         },
-        "bronzong": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "celebi": {
+        "cetitan": {
             "cost": 9,
             "drafted_in": []
         },
@@ -2524,439 +2132,371 @@
             "cost": 9,
             "drafted_in": []
         },
-        "cyclizar": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                3,
-                4
-            ]
-        },
-        "darmanitan": {
-            "cost": 9,
-            "drafted_in": [
-                2
-            ]
-        },
-        "diggersby": {
+        "chansey": {
             "cost": 9,
             "drafted_in": []
         },
-        "donphan": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                5
-            ]
-        },
-        "dugtrio": {
+        "claydol": {
             "cost": 9,
             "drafted_in": []
         },
-        "entei": {
+        "dondozo": {
             "cost": 9,
-            "drafted_in": [
-                4
-            ]
-        },
-        "floetteeternal": {
-            "cost": 9,
-            "drafted_in": [
-                2,
-                4
-            ]
-        },
-        "florges": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                2,
-                3
-            ]
-        },
-        "gardevoir": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "hydrapple": {
-            "cost": 9,
-            "drafted_in": [
-                3
-            ]
-        },
-        "incineroar": {
-            "cost": 9,
-            "drafted_in": [
-                4
-            ]
-        },
-        "ironjugulis": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "lokix": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "magnezone": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "mesprit": {
-            "cost": 9,
-            "drafted_in": [
-                1
-            ]
-        },
-        "munkidori": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                4
-            ]
-        },
-        "overqwil": {
-            "cost": 9,
-            "drafted_in": [
-                2,
-                3,
-                5
-            ]
-        },
-        "porygon2": {
-            "cost": 9,
-            "drafted_in": [
-                4
-            ]
-        },
-        "registeel": {
-            "cost": 9,
-            "drafted_in": [
-                4
-            ]
-        },
-        "roserade": {
-            "cost": 9,
-            "drafted_in": [
-                2,
-                3
-            ]
-        },
-        "rotommow": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                2
-            ]
-        },
-        "scolipedemega": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "scraftymega": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "sinistcha": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "slitherwing": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "starmie": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "suicune": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "talonflame": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "tentacruel": {
-            "cost": 9,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "umbreon": {
-            "cost": 9,
-            "drafted_in": [
-                4,
-                5
-            ]
-        },
-        "vaporeon": {
-            "cost": 9,
-            "drafted_in": [
-                2,
-                3
-            ]
-        },
-        "xurkitree": {
-            "cost": 9,
-            "drafted_in": []
-        },
-        "araquanid": {
-            "cost": 8,
-            "drafted_in": [
-                3,
-                4
-            ]
-        },
-        "armarouge": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "chandeluremega": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "cloyster": {
-            "cost": 8,
-            "drafted_in": [
-                3
-            ]
-        },
-        "conkeldurr": {
-            "cost": 8,
-            "drafted_in": [
-                4
-            ]
-        },
-        "diancie": {
-            "cost": 8,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "drapion": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "gallade": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "garganacl": {
-            "cost": 8,
-            "drafted_in": [
-                3
-            ]
-        },
-        "gastrodon": {
-            "cost": 8,
-            "drafted_in": [
-                1,
-                4
-            ]
-        },
-        "gyarados": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "haxorus": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "heracross": {
-            "cost": 8,
-            "drafted_in": [
-                5
-            ]
-        },
-        "jellicent": {
-            "cost": 8,
-            "drafted_in": [
-                4
-            ]
-        },
-        "meloetta": {
-            "cost": 8,
-            "drafted_in": [
-                2
-            ]
-        },
-        "mudsdale": {
-            "cost": 8,
-            "drafted_in": [
-                1
-            ]
-        },
-        "ninetales": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "noivern": {
-            "cost": 8,
-            "drafted_in": [
-                4
-            ]
-        },
-        "okidogi": {
-            "cost": 8,
-            "drafted_in": [
-                1,
-                2
-            ]
-        },
-        "pawmot": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "pinsirmega": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "porygonz": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "revavroom": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "ribombee": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "salazzle": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "seismitoad": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "shaymin": {
-            "cost": 8,
-            "drafted_in": [
-                3
-            ]
-        },
-        "staraptor": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "swellow": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "taurospaldeaaqua": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "tornadus": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "toxtricity": {
-            "cost": 8,
-            "drafted_in": [
-                4
-            ]
-        },
-        "tsareena": {
-            "cost": 8,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4
-            ]
-        },
-        "vikavolt": {
-            "cost": 8,
-            "drafted_in": []
-        },
-        "arctozolt": {
-            "cost": 7,
-            "drafted_in": []
-        },
-        "aromatisse": {
-            "cost": 7,
-            "drafted_in": [
-                5
-            ]
-        },
-        "bisharp": {
-            "cost": 7,
-            "drafted_in": []
-        },
-        "blissey": {
-            "cost": 7,
-            "drafted_in": []
-        },
-        "braviaryhisui": {
-            "cost": 7,
-            "drafted_in": []
-        },
-        "cofagrigus": {
-            "cost": 7,
-            "drafted_in": []
-        },
-        "comfey": {
-            "cost": 7,
-            "drafted_in": [
-                1,
-                3
-            ]
-        },
-        "crawdaunt": {
-            "cost": 7,
-            "drafted_in": []
-        },
-        "dragalge": {
-            "cost": 7,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "drampamega": {
-            "cost": 7,
             "drafted_in": []
         },
         "dudunsparce": {
-            "cost": 7,
-            "drafted_in": [
-                2,
-                3
-            ]
-        },
-        "eelektrossmega": {
-            "cost": 7,
+            "cost": 9,
             "drafted_in": []
         },
-        "emboarmega": {
-            "cost": 7,
+        "duraludon": {
+            "cost": 9,
             "drafted_in": []
         },
-        "escavalier": {
-            "cost": 7,
+        "eelektross": {
+            "cost": 9,
             "drafted_in": []
         },
-        "espathra": {
-            "cost": 7,
+        "espeon": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "flamigo": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "flygon": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "froslass": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "slowbrogalar": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "goodra": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "decidueyehisui": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "hitmontop": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "maushold": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "scovillainmega": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "mismagius": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "mudsdale": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "noivern": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "taurospaldeacombat": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "taurospaldeablaze": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "piloswine": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "polteageist": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "qwilfish": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "registeel": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "rhyperior": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "staraptor": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "toxicroak": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "toxtricity": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "vikavolt": {
+            "cost": 9,
+            "drafted_in": []
+        },
+        "alcremie": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "persianalola": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "raichualola": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "arboliva": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "aromatisse": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "barbaracle": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "bisharp": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "brutebonnet": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "chesnaught": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "cinccino": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "copperajah": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "crawdaunt": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "crobat": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "cryogonal": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "drednaw": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "drifblim": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "druddigon": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "farigiraf": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "forretress": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "articunogalar": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "galvantula": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "gligar": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "grafaiai": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "hariyama": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "heliolisk": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "ironthorns": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "jolteon": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "magnezone": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "mantine": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "medicham": {
+            "cost": 8,
             "drafted_in": []
         },
         "falinksmega": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "glaliemega": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "scraftymega": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "victreebelmega": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "muk": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "orthworm": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "pincurchin": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "quagsire": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "roserade": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "runerigus": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "sandaconda": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "skuntank": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "stakataka": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "tatsugiri": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "torterra": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "tyrantrum": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "vileplume": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "weezing": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "whimsicott": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "wochien": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "yanmega": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "zoroark": {
+            "cost": 8,
+            "drafted_in": []
+        },
+        "marowakalola": {
             "cost": 7,
             "drafted_in": []
         },
-        "feraligatr": {
+        "ambipom": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "arctovish": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "bewear": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "dachsbun": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "doublade": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "drampa": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "dugtrio": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "durant": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "flapple": {
             "cost": 7,
             "drafted_in": []
         },
@@ -2964,596 +2504,463 @@
             "cost": 7,
             "drafted_in": []
         },
-        "goodra": {
+        "golisopod": {
             "cost": 7,
             "drafted_in": []
         },
-        "heliolisk": {
+        "electrodehisui": {
             "cost": 7,
             "drafted_in": []
         },
-        "hitmontop": {
-            "cost": 7,
-            "drafted_in": [
-                2
-            ]
-        },
-        "indeedee": {
-            "cost": 7,
-            "drafted_in": [
-                3
-            ]
-        },
-        "ironleaves": {
+        "typhlosionhisui": {
             "cost": 7,
             "drafted_in": []
         },
-        "kilowattrel": {
-            "cost": 7,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "kingdra": {
+        "honchkrow": {
             "cost": 7,
             "drafted_in": []
         },
-        "lucario": {
+        "hoopa": {
             "cost": 7,
             "drafted_in": []
         },
-        "maushold": {
+        "houndstone": {
             "cost": 7,
-            "drafted_in": [
-                4
-            ]
+            "drafted_in": []
         },
-        "meowsticmmega": {
+        "kabutops": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "lanturn": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "lycanroc": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "magmortar": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "emboarmega": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "golurkmega": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "houndoommega": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "manectricmega": {
             "cost": 7,
             "drafted_in": []
         },
         "miltank": {
             "cost": 7,
-            "drafted_in": [
-                5
-            ]
+            "drafted_in": []
         },
-        "mimikyu": {
-            "cost": 7,
-            "drafted_in": [
-                4
-            ]
-        },
-        "obstagoon": {
-            "cost": 7,
-            "drafted_in": [
-                3
-            ]
-        },
-        "politoed": {
+        "omastar": {
             "cost": 7,
             "drafted_in": []
         },
-        "regieleki": {
+        "oricorio": {
             "cost": 7,
             "drafted_in": []
         },
-        "rhyperior": {
+        "pangoro": {
             "cost": 7,
             "drafted_in": []
         },
-        "scovillainmega": {
+        "passimian": {
             "cost": 7,
             "drafted_in": []
         },
-        "steelix": {
+        "regirock": {
             "cost": 7,
             "drafted_in": []
         },
-        "steelixmega": {
+        "rotomfrost": {
             "cost": 7,
             "drafted_in": []
         },
-        "taurospaldeablaze": {
-            "cost": 7,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "torterra": {
+        "sableye": {
             "cost": 7,
             "drafted_in": []
         },
-        "vanilluxe": {
+        "sceptile": {
             "cost": 7,
             "drafted_in": []
         },
-        "venusaur": {
+        "scrafty": {
             "cost": 7,
             "drafted_in": []
         },
-        "whimsicott": {
+        "sharpedo": {
             "cost": 7,
             "drafted_in": []
         },
-        "zoroark": {
+        "sigilyph": {
             "cost": 7,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
-        "abomasnow": {
+        "slurpuff": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "smeargle": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "spiritomb": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "stoutland": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "swellow": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "swoobat": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "thwackey": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "toedscruel": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "venomoth": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "virizion": {
+            "cost": 7,
+            "drafted_in": []
+        },
+        "aerodactyl": {
             "cost": 6,
             "drafted_in": []
         },
-        "absolmega": {
+        "sandslashalola": {
             "cost": 6,
             "drafted_in": []
         },
-        "bellibolt": {
-            "cost": 6,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
-        "bewear": {
+        "articuno": {
             "cost": 6,
             "drafted_in": []
         },
-        "braviary": {
+        "audino": {
             "cost": 6,
             "drafted_in": []
         },
-        "brutebonnet": {
+        "bruxish": {
             "cost": 6,
             "drafted_in": []
         },
-        "chansey": {
-            "cost": 6,
-            "drafted_in": [
-                3
-            ]
-        },
-        "chesnaught": {
-            "cost": 6,
-            "drafted_in": [
-                3,
-                4
-            ]
-        },
-        "crabominablemega": {
+        "charizard": {
             "cost": 6,
             "drafted_in": []
         },
-        "delphox": {
+        "crustle": {
             "cost": 6,
             "drafted_in": []
         },
-        "espeon": {
+        "dusclops": {
             "cost": 6,
             "drafted_in": []
         },
-        "flygon": {
-            "cost": 6,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "forretress": {
-            "cost": 6,
-            "drafted_in": [
-                1,
-                4
-            ]
-        },
-        "froslass": {
+        "emboar": {
             "cost": 6,
             "drafted_in": []
         },
-        "galvantula": {
-            "cost": 6,
-            "drafted_in": [
-                4
-            ]
-        },
-        "gligar": {
-            "cost": 6,
-            "drafted_in": [
-                1,
-                4
-            ]
-        },
-        "golurkmega": {
+        "escavalier": {
             "cost": 6,
             "drafted_in": []
         },
-        "houndoommega": {
+        "exploud": {
             "cost": 6,
             "drafted_in": []
         },
-        "ironthorns": {
-            "cost": 6,
-            "drafted_in": [
-                1
-            ]
-        },
-        "manectricmega": {
-            "cost": 6,
-            "drafted_in": [
-                4
-            ]
-        },
-        "mismagius": {
+        "corsolagalar": {
             "cost": 6,
             "drafted_in": []
         },
-        "orthworm": {
+        "gourgeist": {
             "cost": 6,
-            "drafted_in": [
-                1
-            ]
+            "drafted_in": []
+        },
+        "hitmonchan": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "komala": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "lurantis": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "mabosstiff": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "machamp": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "malamar": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "audinomega": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "drampamega": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "meowsticf": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "mrrime": {
+            "cost": 6,
+            "drafted_in": []
         },
         "palossand": {
             "cost": 6,
             "drafted_in": []
         },
-        "pangoro": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "persianalola": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "polteageist": {
-            "cost": 6,
-            "drafted_in": [
-                2
-            ]
-        },
-        "qwilfish": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "qwilfishhisui": {
-            "cost": 6,
-            "drafted_in": [
-                5
-            ]
-        },
-        "regidrago": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "rotomfrost": {
-            "cost": 6,
-            "drafted_in": [
-                2
-            ]
-        },
-        "sceptilemega": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "scrafty": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "slowbrogalar": {
-            "cost": 6,
-            "drafted_in": [
-                4
-            ]
-        },
-        "slurpuff": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "stakataka": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "victreebelmega": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "weezing": {
-            "cost": 6,
-            "drafted_in": []
-        },
-        "wochien": {
-            "cost": 6,
-            "drafted_in": [
-                5
-            ]
-        },
-        "yanmega": {
-            "cost": 6,
-            "drafted_in": [
-                1
-            ]
-        },
-        "zygarde10": {
-            "cost": 6,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "arboliva": {
-            "cost": 5,
-            "drafted_in": [
-                1
-            ]
-        },
-        "articunogalar": {
-            "cost": 5,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "bombirdier": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "brambleghast": {
-            "cost": 5,
-            "drafted_in": [
-                2,
-                4
-            ]
-        },
-        "cetitan": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "cinccino": {
-            "cost": 5,
-            "drafted_in": [
-                2
-            ]
-        },
-        "decidueye": {
-            "cost": 5,
-            "drafted_in": [
-                4
-            ]
-        },
-        "dhelmise": {
-            "cost": 5,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "ditto": {
-            "cost": 5,
-            "drafted_in": [
-                3
-            ]
-        },
-        "drampa": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "eelektross": {
-            "cost": 5,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "electrodehisui": {
-            "cost": 5,
-            "drafted_in": [
-                4
-            ]
-        },
-        "emboar": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "farigiraf": {
-            "cost": 5,
-            "drafted_in": [
-                2
-            ]
-        },
-        "flamigo": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "hariyama": {
-            "cost": 5,
-            "drafted_in": [
-                4
-            ]
-        },
-        "hitmonlee": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "inteleon": {
-            "cost": 5,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "lanturn": {
-            "cost": 5,
-            "drafted_in": [
-                5
-            ]
-        },
-        "lickilicky": {
-            "cost": 5,
-            "drafted_in": [
-                1
-            ]
-        },
-        "machamp": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "medicham": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "muk": {
-            "cost": 5,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4
-            ]
-        },
-        "passimian": {
-            "cost": 5,
-            "drafted_in": [
-                3
-            ]
-        },
-        "piloswine": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "quagsire": {
-            "cost": 5,
-            "drafted_in": [
-                2
-            ]
-        },
         "rotom": {
-            "cost": 5,
-            "drafted_in": [
-                3
-            ]
-        },
-        "rotomfan": {
-            "cost": 5,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "sableye": {
-            "cost": 5,
-            "drafted_in": [
-                3
-            ]
-        },
-        "sharpedo": {
-            "cost": 5,
-            "drafted_in": []
-        },
-        "sigilyph": {
-            "cost": 5,
+            "cost": 6,
             "drafted_in": []
         },
         "sirfetchd": {
-            "cost": 5,
+            "cost": 6,
             "drafted_in": []
         },
-        "skuntank": {
-            "cost": 5,
-            "drafted_in": [
-                1,
-                3
-            ]
+        "tangela": {
+            "cost": 6,
+            "drafted_in": []
         },
-        "tyrantrum": {
-            "cost": 5,
+        "tauros": {
+            "cost": 6,
             "drafted_in": []
         },
         "ursaring": {
-            "cost": 5,
-            "drafted_in": [
-                1
-            ]
-        },
-        "venomoth": {
-            "cost": 5,
+            "cost": 6,
             "drafted_in": []
         },
-        "vileplume": {
-            "cost": 5,
+        "veluza": {
+            "cost": 6,
             "drafted_in": []
         },
-        "virizion": {
-            "cost": 5,
+        "victreebel": {
+            "cost": 6,
             "drafted_in": []
         },
         "xatu": {
+            "cost": 6,
+            "drafted_in": []
+        },
+        "exeggutoralola": {
             "cost": 5,
             "drafted_in": []
         },
-        "accelgor": {
-            "cost": 4,
-            "drafted_in": [
-                2,
-                5
-            ]
-        },
-        "alcremie": {
-            "cost": 4,
+        "bellossom": {
+            "cost": 5,
             "drafted_in": []
         },
-        "ampharosmega": {
-            "cost": 4,
+        "braviary": {
+            "cost": 5,
             "drafted_in": []
         },
-        "audino": {
-            "cost": 4,
+        "coalossal": {
+            "cost": 5,
             "drafted_in": []
         },
-        "audinomega": {
-            "cost": 4,
-            "drafted_in": [
-                3
-            ]
+        "crabominable": {
+            "cost": 5,
+            "drafted_in": []
         },
-        "banettemega": {
-            "cost": 4,
-            "drafted_in": [
-                1
-            ]
+        "cradily": {
+            "cost": 5,
+            "drafted_in": []
         },
-        "barbaracle": {
-            "cost": 4,
+        "ditto": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "electivire": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "falinks": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "garbodor": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "golurk": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "gothitelle": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "gurdurr": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "sneaselhisui": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "lapras": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "leavanny": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "lilligant": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "ludicolo": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "magneton": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "abomasnowmega": {
+            "cost": 5,
             "drafted_in": []
         },
         "cameruptmega": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "orbeetle": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "poliwrath": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "primeape": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "raichu": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "regice": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "rhydon": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "rotomfan": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "sawk": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "sneasel": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "steelix": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "togedemaru": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "typhlosion": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "vanilluxe": {
+            "cost": 5,
+            "drafted_in": []
+        },
+        "abomasnow": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "aggron": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "dugtrioalola": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "golemalola": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "appletun": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "aurorus": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "avalugg": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "basculin": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "basculinbluestriped": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "beartic": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "bombirdier": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "bouffalant": {
+            "cost": 4,
+            "drafted_in": []
+        },
+        "carracosta": {
             "cost": 4,
             "drafted_in": []
         },
@@ -3561,117 +2968,47 @@
             "cost": 4,
             "drafted_in": []
         },
-        "decidueyehisui": {
+        "clawitzer": {
             "cost": 4,
             "drafted_in": []
         },
-        "drednaw": {
+        "cursola": {
             "cost": 4,
             "drafted_in": []
         },
-        "drifblim": {
-            "cost": 4,
-            "drafted_in": [
-                3
-            ]
-        },
-        "druddigon": {
-            "cost": 4,
-            "drafted_in": [
-                5
-            ]
-        },
-        "duraludon": {
+        "dipplin": {
             "cost": 4,
             "drafted_in": []
         },
-        "electivire": {
+        "dodrio": {
             "cost": 4,
             "drafted_in": []
         },
-        "exploud": {
+        "dubwool": {
             "cost": 4,
             "drafted_in": []
         },
-        "floatzel": {
+        "dusknoir": {
             "cost": 4,
             "drafted_in": []
         },
-        "garbodor": {
+        "frosmoth": {
             "cost": 4,
             "drafted_in": []
-        },
-        "glaliemega": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "glastrier": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "golurk": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "gothorita": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "gourgeist": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "grafaiai": {
-            "cost": 4,
-            "drafted_in": [
-                5
-            ]
         },
         "granbull": {
             "cost": 4,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
-        "hitmonchan": {
+        "lickilicky": {
             "cost": 4,
             "drafted_in": []
         },
-        "hoopa": {
-            "cost": 4,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "jolteon": {
-            "cost": 4,
-            "drafted_in": [
-                2,
-                3,
-                4
-            ]
-        },
-        "lilligant": {
+        "masquerain": {
             "cost": 4,
             "drafted_in": []
         },
-        "mabosstiff": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "magmortar": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "magneton": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "marowakalola": {
+        "meganium": {
             "cost": 4,
             "drafted_in": []
         },
@@ -3679,159 +3016,79 @@
             "cost": 4,
             "drafted_in": []
         },
-        "omastar": {
+        "sandslash": {
             "cost": 4,
             "drafted_in": []
         },
-        "oricorio": {
+        "sawsbuck": {
             "cost": 4,
             "drafted_in": []
         },
-        "primeape": {
+        "scovillain": {
             "cost": 4,
             "drafted_in": []
         },
-        "pyroar": {
+        "typenull": {
             "cost": 4,
             "drafted_in": []
         },
-        "raichualola": {
+        "vivillon": {
             "cost": 4,
             "drafted_in": []
         },
-        "sandaconda": {
-            "cost": 4,
-            "drafted_in": [
-                3
-            ]
-        },
-        "sawk": {
+        "wishiwashi": {
             "cost": 4,
             "drafted_in": []
         },
-        "stunfisk": {
+        "wyrdeer": {
             "cost": 4,
             "drafted_in": []
         },
-        "tangela": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "toedscruel": {
-            "cost": 4,
-            "drafted_in": [
-                2
-            ]
-        },
-        "toxicroak": {
-            "cost": 4,
-            "drafted_in": []
-        },
-        "typhlosionhisui": {
-            "cost": 4,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "abomasnowmega": {
+        "accelgor": {
             "cost": 3,
             "drafted_in": []
         },
-        "ambipom": {
-            "cost": 3,
-            "drafted_in": [
-                5
-            ]
-        },
-        "appletun": {
+        "cramorant": {
             "cost": 3,
             "drafted_in": []
         },
-        "archeops": {
+        "eiscue": {
             "cost": 3,
             "drafted_in": []
         },
-        "arctovish": {
+        "flareon": {
             "cost": 3,
             "drafted_in": []
         },
-        "articuno": {
-            "cost": 3,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "aurorus": {
+        "mrmimegalar": {
             "cost": 3,
             "drafted_in": []
         },
-        "bouffalant": {
-            "cost": 3,
-            "drafted_in": [
-                1
-            ]
-        },
-        "charizard": {
+        "rapidashgalar": {
             "cost": 3,
             "drafted_in": []
         },
-        "clawitzer": {
+        "stunfiskgalar": {
             "cost": 3,
             "drafted_in": []
         },
-        "claydol": {
+        "gogoat": {
             "cost": 3,
             "drafted_in": []
         },
-        "copperajah": {
+        "golbat": {
             "cost": 3,
             "drafted_in": []
         },
-        "cradily": {
-            "cost": 3,
-            "drafted_in": [
-                3
-            ]
-        },
-        "crustle": {
+        "golduck": {
             "cost": 3,
             "drafted_in": []
         },
-        "cryogonal": {
-            "cost": 3,
-            "drafted_in": [
-                5
-            ]
-        },
-        "doublade": {
+        "gorebyss": {
             "cost": 3,
             "drafted_in": []
         },
-        "durant": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "dusknoir": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "eldegoss": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "golemalola": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "golisopod": {
+        "gothorita": {
             "cost": 3,
             "drafted_in": []
         },
@@ -3839,49 +3096,31 @@
             "cost": 3,
             "drafted_in": []
         },
-        "honchkrow": {
+        "avalugghisui": {
             "cost": 3,
             "drafted_in": []
         },
-        "houndstone": {
+        "houndoom": {
             "cost": 3,
             "drafted_in": []
         },
         "kangaskhan": {
             "cost": 3,
-            "drafted_in": [
-                5
-            ]
+            "drafted_in": []
         },
-        "komala": {
+        "klawf": {
             "cost": 3,
-            "drafted_in": [
-                4
-            ]
+            "drafted_in": []
+        },
+        "klinklang": {
+            "cost": 3,
+            "drafted_in": []
         },
         "liepard": {
             "cost": 3,
             "drafted_in": []
         },
-        "linoone": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "ludicolo": {
-            "cost": 3,
-            "drafted_in": [
-                4
-            ]
-        },
-        "lycanroc": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "malamar": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "malamarmega": {
+        "lycanrocmidnight": {
             "cost": 3,
             "drafted_in": []
         },
@@ -3889,7 +3128,19 @@
             "cost": 3,
             "drafted_in": []
         },
-        "orbeetle": {
+        "morpeko": {
+            "cost": 3,
+            "drafted_in": []
+        },
+        "mrmime": {
+            "cost": 3,
+            "drafted_in": []
+        },
+        "naclstack": {
+            "cost": 3,
+            "drafted_in": []
+        },
+        "ninjask": {
             "cost": 3,
             "drafted_in": []
         },
@@ -3897,31 +3148,23 @@
             "cost": 3,
             "drafted_in": []
         },
-        "pincurchin": {
-            "cost": 3,
-            "drafted_in": [
-                3,
-                4,
-                5
-            ]
-        },
-        "raichu": {
-            "cost": 3,
-            "drafted_in": [
-                1
-            ]
-        },
-        "rapidash": {
-            "cost": 3,
-            "drafted_in": [
-                2
-            ]
-        },
-        "rapidashgalar": {
+        "probopass": {
             "cost": 3,
             "drafted_in": []
         },
-        "regigigas": {
+        "pyroar": {
+            "cost": 3,
+            "drafted_in": []
+        },
+        "pyukumuku": {
+            "cost": 3,
+            "drafted_in": []
+        },
+        "rampardos": {
+            "cost": 3,
+            "drafted_in": []
+        },
+        "rapidash": {
             "cost": 3,
             "drafted_in": []
         },
@@ -3929,56 +3172,31 @@
             "cost": 3,
             "drafted_in": []
         },
-        "runerigus": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "sceptile": {
-            "cost": 3,
-            "drafted_in": []
-        },
         "scyther": {
             "cost": 3,
             "drafted_in": []
         },
-        "smeargle": {
-            "cost": 3,
-            "drafted_in": [
-                2,
-                3
-            ]
-        },
-        "sneasel": {
+        "shedinja": {
             "cost": 3,
             "drafted_in": []
         },
-        "sneaselhisui": {
+        "shiinotic": {
             "cost": 3,
             "drafted_in": []
         },
-        "spiritomb": {
+        "stunfisk": {
             "cost": 3,
             "drafted_in": []
         },
-        "stoutland": {
+        "throh": {
             "cost": 3,
             "drafted_in": []
         },
-        "stunfiskgalar": {
-            "cost": 3,
-            "drafted_in": [
-                3
-            ]
-        },
-        "tatsugiri": {
+        "toucannon": {
             "cost": 3,
             "drafted_in": []
         },
-        "tauros": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "taurospaldeacombat": {
+        "trevenant": {
             "cost": 3,
             "drafted_in": []
         },
@@ -3986,45 +3204,23 @@
             "cost": 3,
             "drafted_in": []
         },
-        "typenull": {
-            "cost": 3,
-            "drafted_in": [
-                4
-            ]
-        },
-        "typhlosion": {
+        "whiscash": {
             "cost": 3,
             "drafted_in": []
         },
-        "victreebel": {
+        "wobbuffet": {
             "cost": 3,
-            "drafted_in": []
-        },
-        "vivillon": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "zangoose": {
-            "cost": 3,
-            "drafted_in": []
-        },
-        "absol": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "aggron": {
-            "cost": 2,
             "drafted_in": []
         },
         "altaria": {
             "cost": 2,
             "drafted_in": []
         },
-        "ampharos": {
+        "arbok": {
             "cost": 2,
             "drafted_in": []
         },
-        "arbok": {
+        "archeops": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4036,48 +3232,6 @@
             "cost": 2,
             "drafted_in": []
         },
-        "avalugg": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "avalugghisui": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "basculin": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "beartic": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "beheeyem": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "bellossom": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "bibarel": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "boltund": {
-            "cost": 2,
-            "drafted_in": [
-                5
-            ]
-        },
-        "bruxish": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "calyrex": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "camerupt": {
             "cost": 2,
             "drafted_in": []
@@ -4086,39 +3240,11 @@
             "cost": 2,
             "drafted_in": []
         },
-        "carracosta": {
+        "carkol": {
             "cost": 2,
             "drafted_in": []
         },
-        "charjabug": {
-            "cost": 2,
-            "drafted_in": [
-                1
-            ]
-        },
-        "chimecho": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "coalossal": {
-            "cost": 2,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
-        },
-        "corsolagalar": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "crabominable": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "cramorant": {
+        "clefairy": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4126,57 +3252,11 @@
             "cost": 2,
             "drafted_in": []
         },
-        "cursola": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dachsbun": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dipplin": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dodrio": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dolliv": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dottler": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dubwool": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "dugtrioalola": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "dunsparce": {
             "cost": 2,
-            "drafted_in": [
-                2
-            ]
-        },
-        "duosion": {
-            "cost": 2,
             "drafted_in": []
         },
-        "dusclops": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "eiscue": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "electabuzz": {
+        "eldegoss": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4184,43 +3264,11 @@
             "cost": 2,
             "drafted_in": []
         },
-        "emolga": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "exeggutor": {
             "cost": 2,
             "drafted_in": []
         },
-        "exeggutoralola": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "falinks": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "flapple": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "flareon": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "fraxure": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "frogadier": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "frosmoth": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "girafarig": {
+        "ferroseed": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4228,23 +3276,11 @@
             "cost": 2,
             "drafted_in": []
         },
-        "gogoat": {
+        "glimmet": {
             "cost": 2,
             "drafted_in": []
         },
-        "golbat": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "golduck": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "golem": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "gorebyss": {
+        "greedent": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4252,15 +3288,15 @@
             "cost": 2,
             "drafted_in": []
         },
-        "gurdurr": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "haunter": {
             "cost": 2,
             "drafted_in": []
         },
-        "houndoom": {
+        "heatmor": {
+            "cost": 2,
+            "drafted_in": []
+        },
+        "sliggoohisui": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4272,62 +3308,23 @@
             "cost": 2,
             "drafted_in": []
         },
+        "jumpluff": {
+            "cost": 2,
+            "drafted_in": []
+        },
         "jynx": {
             "cost": 2,
-            "drafted_in": [
-                5
-            ]
-        },
-        "kabutops": {
-            "cost": 2,
             "drafted_in": []
-        },
-        "kadabra": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "kecleon": {
-            "cost": 2,
-            "drafted_in": [
-                1,
-                2
-            ]
         },
         "kingler": {
             "cost": 2,
             "drafted_in": []
         },
-        "klawf": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "klinklang": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "lapras": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "leafeon": {
             "cost": 2,
-            "drafted_in": [
-                1,
-                5
-            ]
-        },
-        "leavanny": {
-            "cost": 2,
-            "drafted_in": [
-                1,
-                2
-            ]
-        },
-        "lickitung": {
-            "cost": 2,
             "drafted_in": []
         },
-        "lurantis": {
+        "linoone": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4335,23 +3332,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "lycanrocmidnight": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "machoke": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "magmar": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "manectric": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "mantine": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4359,19 +3340,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "masquerain": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "mawile": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "meganium": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "meowstic": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4379,33 +3348,15 @@
             "cost": 2,
             "drafted_in": []
         },
-        "monferno": {
+        "morgrem": {
             "cost": 2,
             "drafted_in": []
         },
-        "morpeko": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "mrmime": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "mrmimegalar": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "mrrime": {
+        "munchlax": {
             "cost": 2,
             "drafted_in": []
         },
         "murkrow": {
-            "cost": 2,
-            "drafted_in": [
-                5
-            ]
-        },
-        "naclstack": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4417,7 +3368,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "persian": {
+        "phione": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4425,27 +3376,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "pinsir": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "poliwrath": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "probopass": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "purugly": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "pyukumuku": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "quaxwell": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4457,31 +3388,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "rampardos": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "raticate": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "raticatealola": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "regice": {
-            "cost": 2,
-            "drafted_in": [
-                4
-            ]
-        },
-        "regirock": {
-            "cost": 2,
-            "drafted_in": [
-                2
-            ]
-        },
-        "rhydon": {
+        "regigigas": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4489,27 +3396,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "sandslash": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "sandslashalola": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "sawsbuck": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "scovillain": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "shedinja": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "shelgon": {
+        "seviper": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4517,15 +3404,9 @@
             "cost": 2,
             "drafted_in": []
         },
-        "shiinotic": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "shuckle": {
             "cost": 2,
-            "drafted_in": [
-                2
-            ]
+            "drafted_in": []
         },
         "simipour": {
             "cost": 2,
@@ -4543,21 +3424,11 @@
             "cost": 2,
             "drafted_in": []
         },
-        "sliggoohisui": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "spidops": {
             "cost": 2,
-            "drafted_in": [
-                2
-            ]
-        },
-        "squawkabilly": {
-            "cost": 2,
             "drafted_in": []
         },
-        "stantler": {
+        "squawkabilly": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4565,11 +3436,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "sudowoodo": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "swoobat": {
+        "swalot": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4577,41 +3444,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "throh": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "thwackey": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "togedemaru": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "toucannon": {
-            "cost": 2,
-            "drafted_in": [
-                4
-            ]
-        },
-        "trapinch": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "trevenant": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "veluza": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "vespiquen": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "vigoroth": {
+        "togetic": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4619,7 +3452,7 @@
             "cost": 2,
             "drafted_in": []
         },
-        "vullaby": {
+        "wailord": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4627,37 +3460,11 @@
             "cost": 2,
             "drafted_in": []
         },
-        "wartortle": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "whiscash": {
-            "cost": 2,
-            "drafted_in": []
-        },
         "wigglytuff": {
-            "cost": 2,
-            "drafted_in": [
-                5
-            ]
-        },
-        "wishiwashi": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "wobbuffet": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "wormadam": {
             "cost": 2,
             "drafted_in": []
         },
         "wugtrio": {
-            "cost": 2,
-            "drafted_in": []
-        },
-        "wyrdeer": {
             "cost": 2,
             "drafted_in": []
         },
@@ -4669,11 +3476,55 @@
             "cost": 1,
             "drafted_in": []
         },
+        "absol": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "aipom": {
             "cost": 1,
             "drafted_in": []
         },
+        "diglettalola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "geodudealola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "graveleralola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "grimeralola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "meowthalola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "raticatealola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "rattataalola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "sandshrewalola": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "vulpixalola": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "amaura": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "ampharos": {
             "cost": 1,
             "drafted_in": []
         },
@@ -4741,6 +3592,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "beheeyem": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "beldum": {
             "cost": 1,
             "drafted_in": []
@@ -4750,6 +3605,10 @@
             "drafted_in": []
         },
         "bergmite": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "bibarel": {
             "cost": 1,
             "drafted_in": []
         },
@@ -4770,6 +3629,10 @@
             "drafted_in": []
         },
         "boldore": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "boltund": {
             "cost": 1,
             "drafted_in": []
         },
@@ -4833,11 +3696,11 @@
             "cost": 1,
             "drafted_in": []
         },
-        "capsakid": {
+        "calyrex": {
             "cost": 1,
             "drafted_in": []
         },
-        "carkol": {
+        "capsakid": {
             "cost": 1,
             "drafted_in": []
         },
@@ -4869,15 +3732,17 @@
             "cost": 1,
             "drafted_in": []
         },
+        "charjabug": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "charmander": {
             "cost": 1,
             "drafted_in": []
         },
         "charmeleon": {
             "cost": 1,
-            "drafted_in": [
-                1
-            ]
+            "drafted_in": []
         },
         "chatot": {
             "cost": 1,
@@ -4907,6 +3772,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "chimecho": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "chinchou": {
             "cost": 1,
             "drafted_in": []
@@ -4920,10 +3789,6 @@
             "drafted_in": []
         },
         "clauncher": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "clefairy": {
             "cost": 1,
             "drafted_in": []
         },
@@ -4941,9 +3806,7 @@
         },
         "combusken": {
             "cost": 1,
-            "drafted_in": [
-                5
-            ]
+            "drafted_in": []
         },
         "corphish": {
             "cost": 1,
@@ -4999,13 +3862,7 @@
         },
         "cutiefly": {
             "cost": 1,
-            "drafted_in": [
-                1,
-                2,
-                3,
-                4,
-                5
-            ]
+            "drafted_in": []
         },
         "cyndaquil": {
             "cost": 1,
@@ -5016,10 +3873,6 @@
             "drafted_in": []
         },
         "darumaka": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "darumakagalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5041,9 +3894,7 @@
         },
         "delibird": {
             "cost": 1,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
         "dewgong": {
             "cost": 1,
@@ -5061,11 +3912,15 @@
             "cost": 1,
             "drafted_in": []
         },
-        "diglettalola": {
+        "doduo": {
             "cost": 1,
             "drafted_in": []
         },
-        "doduo": {
+        "dolliv": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "dottler": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5105,6 +3960,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "duosion": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "duskull": {
             "cost": 1,
             "drafted_in": []
@@ -5129,6 +3988,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "electabuzz": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "electrike": {
             "cost": 1,
             "drafted_in": []
@@ -5141,21 +4004,19 @@
             "cost": 1,
             "drafted_in": []
         },
+        "emolga": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "espurr": {
             "cost": 1,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
         "exeggcute": {
             "cost": 1,
             "drafted_in": []
         },
         "farfetchd": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "farfetchdgalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5168,10 +4029,6 @@
             "drafted_in": []
         },
         "fennekin": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "ferroseed": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5223,6 +4080,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "fraxure": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "frigibax": {
             "cost": 1,
             "drafted_in": []
@@ -5235,21 +4096,55 @@
             "cost": 1,
             "drafted_in": []
         },
+        "frogadier": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "fuecoco": {
             "cost": 1,
             "drafted_in": []
         },
         "furfrou": {
             "cost": 1,
-            "drafted_in": [
-                5
-            ]
+            "drafted_in": []
         },
         "furret": {
             "cost": 1,
             "drafted_in": []
         },
         "gabite": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "darumakagalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "farfetchdgalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "linoonegalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "meowthgalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "ponytagalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "slowpokegalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "yamaskgalar": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "zigzagoongalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5261,10 +4156,6 @@
             "cost": 1,
             "drafted_in": []
         },
-        "geodudealola": {
-            "cost": 1,
-            "drafted_in": []
-        },
         "gible": {
             "cost": 1,
             "drafted_in": []
@@ -5273,19 +4164,19 @@
             "cost": 1,
             "drafted_in": []
         },
-        "glalie": {
-            "cost": 1,
-            "drafted_in": [
-                2,
-                4,
-                5
-            ]
-        },
-        "glameow": {
+        "gimmighoulroaming": {
             "cost": 1,
             "drafted_in": []
         },
-        "glimmet": {
+        "girafarig": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "glalie": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "glameow": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5294,6 +4185,10 @@
             "drafted_in": []
         },
         "goldeen": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "golem": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5315,16 +4210,9 @@
         },
         "grapploct": {
             "cost": 1,
-            "drafted_in": [
-                1,
-                2
-            ]
-        },
-        "graveler": {
-            "cost": 1,
             "drafted_in": []
         },
-        "graveleralola": {
+        "graveler": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5332,17 +4220,7 @@
             "cost": 1,
             "drafted_in": []
         },
-        "greedent": {
-            "cost": 1,
-            "drafted_in": [
-                1
-            ]
-        },
         "grimer": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "grimeralola": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5355,10 +4233,6 @@
             "drafted_in": []
         },
         "growlithe": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "growlithehisui": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5394,10 +4268,6 @@
             "cost": 1,
             "drafted_in": []
         },
-        "heatmor": {
-            "cost": 1,
-            "drafted_in": []
-        },
         "helioptile": {
             "cost": 1,
             "drafted_in": []
@@ -5407,6 +4277,18 @@
             "drafted_in": []
         },
         "hippopotas": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "growlithehisui": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "voltorbhisui": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "zoruahisui": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5462,11 +4344,11 @@
             "cost": 1,
             "drafted_in": []
         },
-        "jumpluff": {
+        "kabuto": {
             "cost": 1,
             "drafted_in": []
         },
-        "kabuto": {
+        "kadabra": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5475,6 +4357,10 @@
             "drafted_in": []
         },
         "karrablast": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "kecleon": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5504,10 +4390,7 @@
         },
         "kricketune": {
             "cost": 1,
-            "drafted_in": [
-                3,
-                5
-            ]
+            "drafted_in": []
         },
         "krokorok": {
             "cost": 1,
@@ -5545,15 +4428,15 @@
             "cost": 1,
             "drafted_in": []
         },
+        "lickitung": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "lileep": {
             "cost": 1,
             "drafted_in": []
         },
         "lillipup": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "linoonegalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5601,6 +4484,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "machoke": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "machop": {
             "cost": 1,
             "drafted_in": []
@@ -5611,12 +4498,13 @@
         },
         "magcargo": {
             "cost": 1,
-            "drafted_in": [
-                1,
-                3
-            ]
+            "drafted_in": []
         },
         "magikarp": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "magmar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5634,15 +4522,11 @@
         },
         "mantyke": {
             "cost": 1,
-            "drafted_in": [
-                1
-            ]
+            "drafted_in": []
         },
         "maractus": {
             "cost": 1,
-            "drafted_in": [
-                5
-            ]
+            "drafted_in": []
         },
         "mareanie": {
             "cost": 1,
@@ -5668,19 +4552,15 @@
             "cost": 1,
             "drafted_in": []
         },
+        "ampharosmega": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "meltan": {
             "cost": 1,
             "drafted_in": []
         },
         "meowth": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "meowthalola": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "meowthgalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5716,15 +4596,13 @@
             "cost": 1,
             "drafted_in": []
         },
-        "morelull": {
+        "monferno": {
             "cost": 1,
             "drafted_in": []
         },
-        "morgrem": {
+        "morelull": {
             "cost": 1,
-            "drafted_in": [
-                2
-            ]
+            "drafted_in": []
         },
         "mothim": {
             "cost": 1,
@@ -5737,13 +4615,6 @@
         "mudkip": {
             "cost": 1,
             "drafted_in": []
-        },
-        "munchlax": {
-            "cost": 1,
-            "drafted_in": [
-                2,
-                4
-            ]
         },
         "munna": {
             "cost": 1,
@@ -5778,10 +4649,6 @@
             "drafted_in": []
         },
         "nincada": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "ninjask": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5833,6 +4700,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "wooperpaldea": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "palpitoad": {
             "cost": 1,
             "drafted_in": []
@@ -5877,6 +4748,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "persian": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "petilil": {
             "cost": 1,
             "drafted_in": []
@@ -5886,10 +4761,6 @@
             "drafted_in": []
         },
         "phantump": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "phione": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5925,6 +4796,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "pinsir": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "piplup": {
             "cost": 1,
             "drafted_in": []
@@ -5950,10 +4825,6 @@
             "drafted_in": []
         },
         "ponyta": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "ponytagalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -5993,6 +4864,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "quaxwell": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "quilava": {
             "cost": 1,
             "drafted_in": []
@@ -6005,19 +4880,17 @@
             "cost": 1,
             "drafted_in": []
         },
-        "rattata": {
+        "raticate": {
             "cost": 1,
             "drafted_in": []
         },
-        "rattataalola": {
+        "rattata": {
             "cost": 1,
             "drafted_in": []
         },
         "relicanth": {
             "cost": 1,
-            "drafted_in": [
-                2
-            ]
+            "drafted_in": []
         },
         "rellor": {
             "cost": 1,
@@ -6033,9 +4906,7 @@
         },
         "riolu": {
             "cost": 1,
-            "drafted_in": [
-                2
-            ]
+            "drafted_in": []
         },
         "rockruff": {
             "cost": 1,
@@ -6067,15 +4938,9 @@
         },
         "sandile": {
             "cost": 1,
-            "drafted_in": [
-                2
-            ]
-        },
-        "sandshrew": {
-            "cost": 1,
             "drafted_in": []
         },
-        "sandshrewalola": {
+        "sandshrew": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6123,11 +4988,11 @@
             "cost": 1,
             "drafted_in": []
         },
-        "seviper": {
+        "sewaddle": {
             "cost": 1,
             "drafted_in": []
         },
-        "sewaddle": {
+        "shelgon": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6215,10 +5080,6 @@
             "cost": 1,
             "drafted_in": []
         },
-        "slowpokegalar": {
-            "cost": 1,
-            "drafted_in": []
-        },
         "slugma": {
             "cost": 1,
             "drafted_in": []
@@ -6299,6 +5160,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "stantler": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "staravia": {
             "cost": 1,
             "drafted_in": []
@@ -6323,6 +5188,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "sudowoodo": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "sunflora": {
             "cost": 1,
             "drafted_in": []
@@ -6333,10 +5202,7 @@
         },
         "surskit": {
             "cost": 1,
-            "drafted_in": [
-                3,
-                5
-            ]
+            "drafted_in": []
         },
         "swablu": {
             "cost": 1,
@@ -6344,17 +5210,7 @@
         },
         "swadloon": {
             "cost": 1,
-            "drafted_in": [
-                3,
-                4
-            ]
-        },
-        "swalot": {
-            "cost": 1,
-            "drafted_in": [
-                1,
-                5
-            ]
+            "drafted_in": []
         },
         "swanna": {
             "cost": 1,
@@ -6366,10 +5222,7 @@
         },
         "swirlix": {
             "cost": 1,
-            "drafted_in": [
-                3,
-                4
-            ]
+            "drafted_in": []
         },
         "tadbulb": {
             "cost": 1,
@@ -6423,10 +5276,6 @@
             "cost": 1,
             "drafted_in": []
         },
-        "togetic": {
-            "cost": 1,
-            "drafted_in": []
-        },
         "torchic": {
             "cost": 1,
             "drafted_in": []
@@ -6444,6 +5293,10 @@
             "drafted_in": []
         },
         "tranquill": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "trapinch": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6487,6 +5340,10 @@
             "cost": 1,
             "drafted_in": []
         },
+        "unown": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "vanillish": {
             "cost": 1,
             "drafted_in": []
@@ -6507,7 +5364,15 @@
             "cost": 1,
             "drafted_in": []
         },
+        "vespiquen": {
+            "cost": 1,
+            "drafted_in": []
+        },
         "vibrava": {
+            "cost": 1,
+            "drafted_in": []
+        },
+        "vigoroth": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6515,17 +5380,11 @@
             "cost": 1,
             "drafted_in": []
         },
-        "voltorbhisui": {
+        "vullaby": {
             "cost": 1,
             "drafted_in": []
         },
         "vulpix": {
-            "cost": 1,
-            "drafted_in": [
-                4
-            ]
-        },
-        "vulpixalola": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6533,7 +5392,7 @@
             "cost": 1,
             "drafted_in": []
         },
-        "wailord": {
+        "wartortle": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6555,9 +5414,7 @@
         },
         "whirlipede": {
             "cost": 1,
-            "drafted_in": [
-                3
-            ]
+            "drafted_in": []
         },
         "whismur": {
             "cost": 1,
@@ -6587,7 +5444,7 @@
             "cost": 1,
             "drafted_in": []
         },
-        "wooperpaldea": {
+        "wormadam": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6600,10 +5457,6 @@
             "drafted_in": []
         },
         "yamask": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "yamaskgalar": {
             "cost": 1,
             "drafted_in": []
         },
@@ -6623,15 +5476,7 @@
             "cost": 1,
             "drafted_in": []
         },
-        "zigzagoongalar": {
-            "cost": 1,
-            "drafted_in": []
-        },
         "zorua": {
-            "cost": 1,
-            "drafted_in": []
-        },
-        "zoruahisui": {
             "cost": 1,
             "drafted_in": []
         },

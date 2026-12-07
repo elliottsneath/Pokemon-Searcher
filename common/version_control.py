@@ -3,7 +3,7 @@ from packaging.version import Version
 from PySide6.QtGui import QAction
 from PySide6.QtWidgets import QStatusBar, QMessageBox, QLabel
 
-VERSION = "0.0.1"
+VERSION = "0.0.2"
 VERSION_URL = "https://raw.githubusercontent.com/elliottsneath/app-version-control/main/version.json"
 VERSION_ID_NUMBER = "01"
 APP_NAME = "Pokemon Draft Searcher"

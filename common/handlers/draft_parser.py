@@ -58,12 +58,18 @@ def _unique_cases(p: str) -> str:
     if "shadow rider" in lp:      return "calyrexshadow"
     if "eternal" in lp or ("floette" in lp and lp.endswith("-e")):
         return "floetteeternal"
-    if "tauros" in lp:
-        if "aqua" in lp:    return "taurospaldeaaqua"
-        if "blaze" in lp:   return "taurospaldeablaze"
-        if "combat" in lp:  return "taurospaldeacombat"
-        if "paldean" in lp: return f"taurospaldea{p.split(' ')[2]}"
+    if "tauros" in lp and "paldean" in lp:
+        if "aqua" in lp or lp.endswith("-a"):  return "taurospaldeaaqua"
+        if "blaze" in lp or lp.endswith("-b"): return "taurospaldeablaze"
+        return "taurospaldeacombat"
+    if "basculin" in lp:
+        if "blue" in lp:  return "basculinbluestriped"
+        if "white" in lp: return "basculinwhitestriped"
     if lp in ("meowstic-mega", "mega meowstic"): return "meowsticmmega"
+    if "meowstic" in lp and "female" in lp:     return "meowsticf"
+    if "nidoran" in lp:
+        if "female" in lp: return "nidoranf"
+        if "male" in lp:   return "nidoranm"
     if "primal" in lp:
         parts = p.split()
         if len(parts) >= 2: return f"{parts[1]}primal"
@@ -152,5 +158,26 @@ def parse_draft_board(xls, target_sheet: str, pokedex: list) -> tuple[dict, int]
                         continue
                     drafted = x_col < grid.shape[1] and str(grid.iat[row, x_col]).strip().upper() == "X"
                     draft_board[key] = {"cost": cost, "drafted_in": [1] if drafted else []}
+
+    # Fallback: bare-cost-header format (e.g., row of 21.0, 20.0, ... with pokemon column immediately to the right)
+    if not draft_board:
+        for header_row in range(grid.shape[0]):
+            for col in range(grid.shape[1] - 1):
+                cell = str(grid.iat[header_row, col]).strip()
+                try:
+                    cost = int(float(cell))
+                except (ValueError, TypeError):
+                    continue
+                if not 1 <= cost <= 30:
+                    continue
+                if str(grid.iat[header_row, col + 1]).strip().lower() not in ("", "nan"):
+                    continue
+
+                poke_col = col + 1
+                for row in range(header_row + 1, grid.shape[0]):
+                    key = normalise_pokemon(grid.iat[row, poke_col])
+                    if key not in pokedex:
+                        continue
+                    draft_board.setdefault(key, {"cost": cost, "drafted_in": []})
 
     return draft_board, draft_pools

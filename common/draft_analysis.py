@@ -30,14 +30,14 @@ class DraftAnalysis:
         "Hazard Removal":   lambda p, f: any(m in p.moves_for(f) for m in ("rapidspin", "defog", "mortalspin", "tidyup", "courtchange")),
         "Knock Off":        lambda p, f: "knockoff" in p.moves_for(f),
         "Trick Room":       lambda p, f: "trickroom" in p.moves_for(f),
-        "Cleric":           lambda p, f: any(m in p.moves_for(f) for m in ("healbell", "aromatherapy", "lunardance")),
+        #"Cleric":           lambda p, f: any(m in p.moves_for(f) for m in ("healbell", "aromatherapy", "lunardance")),
         "Physical Wall":    lambda p, _: p.stats[DraftAnalysis.DEF] >= 100 and p.stats[DraftAnalysis.HP] >= 80,
         "Special Wall":     lambda p, _: p.stats[DraftAnalysis.SPD] >= 100 and p.stats[DraftAnalysis.HP] >= 80,
         "Speed Control":    lambda p, f: p.stats[DraftAnalysis.SPE] >= 110 or any(m in p.moves_for(f) for m in ("tailwind", "trickroom", "stickywebs", "thunderwave")),
-        "Contact Punish":   lambda p, _: any(a in DraftAnalysis.all_abilities(p) for a in ("Rough Skin", "Iron Barbs", "Static", "Flame Body")) and p.stats[DraftAnalysis.DEF] >= 80,
+        #"Contact Punish":   lambda p, _: any(a in DraftAnalysis.all_abilities(p) for a in ("Rough Skin", "Iron Barbs", "Static", "Flame Body")) and p.stats[DraftAnalysis.DEF] >= 80,
         "Spinblocker":      lambda p, _: "Ghost" in p.types,
         "Fast Mon":         lambda p, _: p.stats[DraftAnalysis.SPE] >= 115,
-        "Sleeper":          lambda p, f: any(m in p.moves_for(f) for m in ("spore",)),
+        #"Sleeper":          lambda p, f: any(m in p.moves_for(f) for m in ("spore",)),
     }
 
     def __init__(self, weaknesses_layout: QLayout, resistances_layout: QLayout, immunities_layout: QLayout):
